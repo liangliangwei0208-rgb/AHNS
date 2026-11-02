@@ -177119,30 +177119,6 @@
     "error": "",
     "fetched_at": "2026-10-16T08:20:53+08:00"
   },
-  "SECURITY:HK:06857:2026-10-16": {
-    "market": "HK",
-    "ticker": "06857",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "daily_fetch_failed",
-    "calendar_is_open": true,
-    "error": "港股日线返回空数据: 06857; ak_stock_hk_hist_em: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_daily_sina_qfq: KeyError('date') | ak_stock_hk_daily_sina_hfq: KeyError('date') | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_hist_em: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) | stock_hk_daily_sina_raw: KeyError('date') | stock_hk_daily_sina_qfq: KeyError('date') | stock_hk_daily_sina_hfq: KeyError('date') | stock_hk_hist_em: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-    "fetched_at": "2026-10-17T08:20:28+08:00"
-  },
-  "SECURITY:HK:06976:2026-10-16": {
-    "market": "HK",
-    "ticker": "06976",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "daily_fetch_failed",
-    "calendar_is_open": true,
-    "error": "港股日线返回空数据: 06976; ak_stock_hk_hist_em: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_daily_sina_qfq: KeyError('date') | ak_stock_hk_daily_sina_hfq: KeyError('date') | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_hist_em: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) | stock_hk_daily_sina_raw: KeyError('date') | stock_hk_daily_sina_qfq: KeyError('date') | stock_hk_daily_sina_hfq: KeyError('date') | stock_hk_hist_em: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-    "fetched_at": "2026-10-17T08:22:36+08:00"
-  },
   "SECURITY:US:.NDX:2026-10-16": {
     "market": "US",
     "ticker": ".NDX",
@@ -177202,21 +177178,6 @@
     "calendar_is_open": null,
     "error": "",
     "fetched_at": "2026-10-17T08:19:25+08:00"
-  },
-  "SECURITY:VIX_LEVEL:VIX:2026-10-16": {
-    "market": "VIX_LEVEL",
-    "ticker": "VIX",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "2026-10-15",
-    "return_pct": null,
-    "status": "stale",
-    "source": "CBOE",
-    "calendar_is_open": null,
-    "error": "VIX trade_date=2026-10-15 与 valuation_anchor_date=2026-10-16 不一致",
-    "fetched_at": "2026-10-17T08:19:28+08:00",
-    "value": 16.46,
-    "display_value": "16.46",
-    "value_type": "level"
   },
   "SECURITY:US:NVDA:2026-10-16": {
     "market": "US",
@@ -177349,18 +177310,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-17T08:19:58+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-10-16": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-17T08:22:11+08:00"
   },
   "SECURITY:US:TSM:2026-10-16": {
     "market": "US",
@@ -177698,18 +177647,6 @@
     "error": "",
     "fetched_at": "2026-10-17T08:20:48+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-10-16": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-17T08:20:50+08:00"
-  },
   "SECURITY:HK:02476:2026-10-16": {
     "market": "HK",
     "ticker": "02476",
@@ -177733,18 +177670,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-17T08:20:53+08:00"
-  },
-  "SECURITY:UNKNOWN:JP3684400009:2026-10-16": {
-    "market": "UNKNOWN",
-    "ticker": "JP3684400009",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-17T08:20:54+08:00"
   },
   "SECURITY:CN:002384:2026-10-16": {
     "market": "CN",
@@ -177781,18 +177706,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-17T08:20:59+08:00"
-  },
-  "SECURITY:US:SMSN:2026-10-16": {
-    "market": "US",
-    "ticker": "SMSN",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "daily_fetch_failed",
-    "calendar_is_open": true,
-    "error": "美股 SMSN 日线获取失败: ak_stock_us_daily_sina: IndexError('list index out of range') | eastmoney_us_hist_daily: RuntimeError(\"东方财富美股日线获取失败: SMSN: 105.SMSN: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) | 106.SMSN: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))) | 107.SMSN: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))\") | yahoo_chart_daily_us_fallback: RuntimeError('Yahoo 美股日线获取失败: SMSN: 403 Client Error: Forbidden for url: https://query1.finance.yahoo.com/v8/finance/chart/SMSN?range=20d&interval=1d&includePrePost=false&events=history')",
-    "fetched_at": "2026-10-17T08:21:02+08:00"
   },
   "SECURITY:US:ONTO:2026-10-16": {
     "market": "US",
@@ -178765,18 +178678,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-17T08:23:04+08:00"
-  },
-  "SECURITY:US:AVB:2026-10-16": {
-    "market": "US",
-    "ticker": "AVB",
-    "valuation_anchor_date": "2026-10-16",
-    "trade_date": "2026-08-14",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
-    "calendar_is_open": true,
-    "error": "trade_date=2026-08-14 与 valuation_anchor_date=2026-10-16 不一致",
-    "fetched_at": "2026-10-17T08:23:07+08:00"
   },
   "SECURITY:HK:01888:2026-10-19": {
     "market": "HK",
@@ -194139,7 +194040,7 @@
     "source": "CBOE",
     "calendar_is_open": null,
     "error": "",
-    "fetched_at": "2026-10-31T09:45:09+08:00",
+    "fetched_at": "2026-11-02T08:40:57+08:00",
     "value": 19.42,
     "display_value": "19.42",
     "value_type": "level"
@@ -194478,7 +194379,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-31T09:46:03+08:00"
+    "fetched_at": "2026-11-02T08:41:18+08:00"
   },
   "SECURITY:US:LLY:2026-10-30": {
     "market": "US",
@@ -194526,7 +194427,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-31T09:46:09+08:00"
+    "fetched_at": "2026-11-02T08:41:20+08:00"
   },
   "SECURITY:US:NVMI:2026-10-30": {
     "market": "US",
@@ -195114,7 +195015,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-31T09:47:20+08:00"
+    "fetched_at": "2026-11-02T08:41:27+08:00"
   },
   "SECURITY:US:CAT:2026-10-30": {
     "market": "US",
