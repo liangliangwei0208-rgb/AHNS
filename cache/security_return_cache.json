@@ -195429,15 +195429,15 @@
     "market": "VIX_LEVEL",
     "ticker": "VIX",
     "valuation_anchor_date": "2026-11-02",
-    "trade_date": "2026-10-30",
+    "trade_date": "2026-11-02",
     "return_pct": null,
-    "status": "stale",
-    "source": "FRED",
+    "status": "traded",
+    "source": "CBOE",
     "calendar_is_open": null,
-    "error": "VIX trade_date=2026-10-30 与 valuation_anchor_date=2026-11-02 不一致",
-    "fetched_at": "2026-11-03T08:18:25+08:00",
-    "value": 19.42,
-    "display_value": "19.42",
+    "error": "",
+    "fetched_at": "2026-11-03T12:53:04+08:00",
+    "value": 21.15,
+    "display_value": "21.15",
     "value_type": "level"
   },
   "SECURITY:US:META:2026-11-02": {
@@ -195858,7 +195858,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-03T08:19:54+08:00"
+    "fetched_at": "2026-11-03T12:53:24+08:00"
   },
   "SECURITY:HK:02476:2026-11-02": {
     "market": "HK",
@@ -195966,7 +195966,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-03T08:20:07+08:00"
+    "fetched_at": "2026-11-03T12:53:26+08:00"
   },
   "SECURITY:US:NVMI:2026-11-02": {
     "market": "US",
@@ -196614,7 +196614,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-03T08:21:24+08:00"
+    "fetched_at": "2026-11-03T12:53:34+08:00"
   },
   "SECURITY:US:CAT:2026-11-02": {
     "market": "US",
@@ -197023,5 +197023,17 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-03T08:22:15+08:00"
+  },
+  "SECURITY:KR:000660:2026-11-03": {
+    "market": "KR",
+    "ticker": "000660",
+    "valuation_anchor_date": "2026-11-03",
+    "trade_date": "",
+    "return_pct": 0.0,
+    "status": "pending",
+    "source": "market_close_not_confirmed",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-11-03T12:55:14+08:00"
   }
 }
