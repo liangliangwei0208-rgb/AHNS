@@ -198594,7 +198594,7 @@
     "source": "FRED",
     "calendar_is_open": null,
     "error": "VIX trade_date=2026-11-03 与 valuation_anchor_date=2026-11-04 不一致",
-    "fetched_at": "2026-11-05T08:32:42+08:00",
+    "fetched_at": "2026-11-05T12:38:28+08:00",
     "value": 20.83,
     "display_value": "20.83",
     "value_type": "level"
@@ -199017,7 +199017,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-05T08:33:49+08:00"
+    "fetched_at": "2026-11-05T12:38:48+08:00"
   },
   "SECURITY:HK:02476:2026-11-04": {
     "market": "HK",
@@ -199125,7 +199125,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-05T08:34:00+08:00"
+    "fetched_at": "2026-11-05T12:38:50+08:00"
   },
   "SECURITY:US:NVMI:2026-11-04": {
     "market": "US",
@@ -199773,7 +199773,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-05T08:35:16+08:00"
+    "fetched_at": "2026-11-05T12:38:58+08:00"
   },
   "SECURITY:US:CAT:2026-11-04": {
     "market": "US",
