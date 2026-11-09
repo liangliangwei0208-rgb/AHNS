@@ -184961,30 +184961,6 @@
     "error": "",
     "fetched_at": "2026-10-23T08:22:20+08:00"
   },
-  "SECURITY:HK:06857:2026-10-23": {
-    "market": "HK",
-    "ticker": "06857",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "daily_fetch_failed",
-    "calendar_is_open": true,
-    "error": "港股日线返回空数据: 06857; ak_stock_hk_hist_em: TypeError(\"'NoneType' object is not subscriptable\") | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_daily_sina_qfq: KeyError('date') | ak_stock_hk_daily_sina_hfq: KeyError('date') | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_hist_em: TypeError(\"'NoneType' object is not subscriptable\") | stock_hk_daily_sina_raw: KeyError('date') | stock_hk_daily_sina_qfq: KeyError('date') | stock_hk_daily_sina_hfq: KeyError('date') | stock_hk_hist_em: TypeError(\"'NoneType' object is not subscriptable\")",
-    "fetched_at": "2026-10-26T12:44:24+08:00"
-  },
-  "SECURITY:HK:06976:2026-10-23": {
-    "market": "HK",
-    "ticker": "06976",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "daily_fetch_failed",
-    "calendar_is_open": true,
-    "error": "港股日线返回空数据: 06976; ak_stock_hk_hist_em: TypeError(\"'NoneType' object is not subscriptable\") | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_daily_sina_qfq: KeyError('date') | ak_stock_hk_daily_sina_hfq: KeyError('date') | ak_stock_hk_daily_sina_raw: KeyError('date') | ak_stock_hk_hist_em: TypeError(\"'NoneType' object is not subscriptable\") | stock_hk_daily_sina_raw: KeyError('date') | stock_hk_daily_sina_qfq: KeyError('date') | stock_hk_daily_sina_hfq: KeyError('date') | stock_hk_hist_em: TypeError(\"'NoneType' object is not subscriptable\")",
-    "fetched_at": "2026-10-26T12:45:14+08:00"
-  },
   "SECURITY:US:.NDX:2026-10-23": {
     "market": "US",
     "ticker": ".NDX",
@@ -185191,18 +185167,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-24T08:15:41+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-10-23": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-26T12:45:06+08:00"
   },
   "SECURITY:US:TSM:2026-10-23": {
     "market": "US",
@@ -185540,18 +185504,6 @@
     "error": "",
     "fetched_at": "2026-10-24T08:16:32+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-10-23": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-26T12:44:32+08:00"
-  },
   "SECURITY:HK:02476:2026-10-23": {
     "market": "HK",
     "ticker": "02476",
@@ -185575,18 +185527,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-24T08:16:38+08:00"
-  },
-  "SECURITY:UNKNOWN:JP3684400009:2026-10-23": {
-    "market": "UNKNOWN",
-    "ticker": "JP3684400009",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-10-26T12:44:34+08:00"
   },
   "SECURITY:CN:002384:2026-10-23": {
     "market": "CN",
@@ -185623,18 +185563,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-24T08:16:43+08:00"
-  },
-  "SECURITY:US:SMSN:2026-10-23": {
-    "market": "US",
-    "ticker": "SMSN",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "daily_fetch_failed",
-    "calendar_is_open": true,
-    "error": "美股 SMSN 日线获取失败: ak_stock_us_daily_sina: IndexError('list index out of range') | eastmoney_us_hist_daily: RuntimeError('东方财富美股日线获取失败: SMSN: 105.SMSN: empty klines | 106.SMSN: empty klines | 107.SMSN: empty klines') | yahoo_chart_daily_us_fallback: RuntimeError('Yahoo 美股日线获取失败: SMSN: 403 Client Error: Forbidden for url: https://query1.finance.yahoo.com/v8/finance/chart/SMSN?range=20d&interval=1d&includePrePost=false&events=history')",
-    "fetched_at": "2026-10-26T12:44:42+08:00"
   },
   "SECURITY:US:ONTO:2026-10-23": {
     "market": "US",
@@ -186607,18 +186535,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-24T08:18:50+08:00"
-  },
-  "SECURITY:US:AVB:2026-10-23": {
-    "market": "US",
-    "ticker": "AVB",
-    "valuation_anchor_date": "2026-10-23",
-    "trade_date": "2026-08-14",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
-    "calendar_is_open": true,
-    "error": "trade_date=2026-08-14 与 valuation_anchor_date=2026-10-23 不一致",
-    "fetched_at": "2026-10-26T12:45:22+08:00"
   },
   "SECURITY:US:ASX:2026-10-23": {
     "market": "US",
@@ -201711,15 +201627,15 @@
     "market": "VIX_LEVEL",
     "ticker": "VIX",
     "valuation_anchor_date": "2026-11-06",
-    "trade_date": "2026-11-05",
+    "trade_date": "2026-11-06",
     "return_pct": null,
-    "status": "stale",
+    "status": "traded",
     "source": "CBOE",
     "calendar_is_open": null,
-    "error": "VIX trade_date=2026-11-05 与 valuation_anchor_date=2026-11-06 不一致",
-    "fetched_at": "2026-11-07T08:28:58+08:00",
-    "value": 28.18,
-    "display_value": "28.18",
+    "error": "",
+    "fetched_at": "2026-11-09T12:39:38+08:00",
+    "value": 25.64,
+    "display_value": "25.64",
     "value_type": "level"
   },
   "SECURITY:US:META:2026-11-06": {
@@ -202140,7 +202056,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-07T08:30:05+08:00"
+    "fetched_at": "2026-11-09T12:39:59+08:00"
   },
   "SECURITY:HK:02476:2026-11-06": {
     "market": "HK",
@@ -202248,7 +202164,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-07T08:30:16+08:00"
+    "fetched_at": "2026-11-09T12:40:01+08:00"
   },
   "SECURITY:US:NVMI:2026-11-06": {
     "market": "US",
@@ -202896,7 +202812,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-07T08:31:33+08:00"
+    "fetched_at": "2026-11-09T12:40:09+08:00"
   },
   "SECURITY:US:CAT:2026-11-06": {
     "market": "US",
