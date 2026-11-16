@@ -193628,18 +193628,6 @@
     "error": "",
     "fetched_at": "2026-10-31T09:46:02+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-10-30": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-10-30",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-02T08:41:18+08:00"
-  },
   "SECURITY:US:LLY:2026-10-30": {
     "market": "US",
     "ticker": "LLY",
@@ -193675,18 +193663,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-31T09:46:08+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-10-30": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-10-30",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-02T08:41:20+08:00"
   },
   "SECURITY:US:NVMI:2026-10-30": {
     "market": "US",
@@ -194263,18 +194239,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-10-31T09:47:19+08:00"
-  },
-  "SECURITY:UNKNOWN:BRK_B:2026-10-30": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-10-30",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-02T08:41:27+08:00"
   },
   "SECURITY:US:CAT:2026-10-30": {
     "market": "US",
@@ -209619,15 +209583,15 @@
     "market": "VIX_LEVEL",
     "ticker": "VIX",
     "valuation_anchor_date": "2026-11-13",
-    "trade_date": "2026-11-12",
+    "trade_date": "2026-11-13",
     "return_pct": null,
-    "status": "stale",
+    "status": "traded",
     "source": "CBOE",
     "calendar_is_open": null,
-    "error": "VIX trade_date=2026-11-12 与 valuation_anchor_date=2026-11-13 不一致",
-    "fetched_at": "2026-11-14T09:20:20+08:00",
-    "value": 18.7,
-    "display_value": "18.70",
+    "error": "",
+    "fetched_at": "2026-11-16T12:39:13+08:00",
+    "value": 19.3,
+    "display_value": "19.30",
     "value_type": "level"
   },
   "SECURITY:US:META:2026-11-13": {
@@ -210048,7 +210012,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-14T09:21:30+08:00"
+    "fetched_at": "2026-11-16T12:39:33+08:00"
   },
   "SECURITY:HK:02476:2026-11-13": {
     "market": "HK",
@@ -210156,7 +210120,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-14T09:21:44+08:00"
+    "fetched_at": "2026-11-16T12:39:36+08:00"
   },
   "SECURITY:US:NVMI:2026-11-13": {
     "market": "US",
@@ -210804,7 +210768,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-14T09:23:00+08:00"
+    "fetched_at": "2026-11-16T12:39:44+08:00"
   },
   "SECURITY:US:CAT:2026-11-13": {
     "market": "US",
