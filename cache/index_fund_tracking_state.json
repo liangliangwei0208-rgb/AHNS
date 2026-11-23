@@ -4,14 +4,14 @@
     "021000": {
       "baseline": {
         "value": "暂不销售",
-        "observed_at": "2026-11-20T09:09:33+08:00"
+        "observed_at": "2026-11-23T13:55:11+08:00"
       },
       "events": {}
     },
     "019441": {
       "baseline": {
         "value": "5元",
-        "observed_at": "2026-11-20T09:09:34+08:00"
+        "observed_at": "2026-11-23T13:55:12+08:00"
       },
       "events": {
         "62d0902191959c950ca2ed2ba62f67f006a360521dee08de6ec62ab9ed824934": {
@@ -28,49 +28,49 @@
     "000834": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-20T09:09:35+08:00"
+        "observed_at": "2026-11-23T13:55:13+08:00"
       },
       "events": {}
     },
     "539001": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-20T09:09:35+08:00"
+        "observed_at": "2026-11-23T13:55:13+08:00"
       },
       "events": {}
     },
     "016452": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-20T09:09:36+08:00"
+        "observed_at": "2026-11-23T13:55:14+08:00"
       },
       "events": {}
     },
     "019736": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-20T09:09:37+08:00"
+        "observed_at": "2026-11-23T13:55:15+08:00"
       },
       "events": {}
     },
     "019547": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:38+08:00"
+        "observed_at": "2026-11-23T13:55:16+08:00"
       },
       "events": {}
     },
     "019172": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-20T09:09:39+08:00"
+        "observed_at": "2026-11-23T13:55:17+08:00"
       },
       "events": {}
     },
     "040046": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:40+08:00"
+        "observed_at": "2026-11-23T13:55:18+08:00"
       },
       "events": {
         "6df45a23781525f77915a28b62b48a177c02fa147ba7427d4e16de78ecebcc94": {
@@ -87,56 +87,56 @@
     "019524": {
       "baseline": {
         "value": "5元",
-        "observed_at": "2026-11-20T09:09:40+08:00"
+        "observed_at": "2026-11-23T13:55:19+08:00"
       },
       "events": {}
     },
     "022525": {
       "baseline": {
         "value": "暂不销售",
-        "observed_at": "2026-11-20T09:09:41+08:00"
+        "observed_at": "2026-11-23T13:55:20+08:00"
       },
       "events": {}
     },
     "015299": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:42+08:00"
+        "observed_at": "2026-11-23T13:55:21+08:00"
       },
       "events": {}
     },
     "016055": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:43+08:00"
+        "observed_at": "2026-11-23T13:55:22+08:00"
       },
       "events": {}
     },
     "016532": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:44+08:00"
+        "observed_at": "2026-11-23T13:55:23+08:00"
       },
       "events": {}
     },
     "160213": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:45+08:00"
+        "observed_at": "2026-11-23T13:55:24+08:00"
       },
       "events": {}
     },
     "018043": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:46+08:00"
+        "observed_at": "2026-11-23T13:55:25+08:00"
       },
       "events": {}
     },
     "270042": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:47+08:00"
+        "observed_at": "2026-11-23T13:55:26+08:00"
       },
       "events": {
         "d9b215a8b6f082ded1aaeb49bafc240a041d12ca402c3c987b77b793d375c989": {
@@ -153,56 +153,56 @@
     "161130": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:48+08:00"
+        "observed_at": "2026-11-23T13:55:26+08:00"
       },
       "events": {}
     },
     "018966": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:49+08:00"
+        "observed_at": "2026-11-23T13:55:27+08:00"
       },
       "events": {}
     },
     "017641": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-20T09:09:50+08:00"
+        "observed_at": "2026-11-23T13:55:28+08:00"
       },
       "events": {}
     },
     "018064": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:50+08:00"
+        "observed_at": "2026-11-23T13:55:29+08:00"
       },
       "events": {}
     },
     "050025": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:51+08:00"
+        "observed_at": "2026-11-23T13:55:30+08:00"
       },
       "events": {}
     },
     "017028": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:52+08:00"
+        "observed_at": "2026-11-23T13:55:31+08:00"
       },
       "events": {}
     },
     "007721": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:53+08:00"
+        "observed_at": "2026-11-23T13:55:32+08:00"
       },
       "events": {}
     },
     "161125": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-20T09:09:54+08:00"
+        "observed_at": "2026-11-23T13:55:33+08:00"
       },
       "events": {}
     }
