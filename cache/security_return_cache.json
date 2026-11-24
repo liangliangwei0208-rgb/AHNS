@@ -219318,7 +219318,7 @@
     "source": "CBOE",
     "calendar_is_open": null,
     "error": "VIX trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T07:58:14+08:00",
+    "fetched_at": "2026-11-24T09:03:02+08:00",
     "value": 35.89,
     "display_value": "35.89",
     "value_type": "level"
@@ -219741,7 +219741,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-24T07:59:45+08:00"
+    "fetched_at": "2026-11-24T09:03:27+08:00"
   },
   "SECURITY:HK:02476:2026-11-23": {
     "market": "HK",
@@ -219849,7 +219849,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-24T08:00:13+08:00"
+    "fetched_at": "2026-11-24T09:03:29+08:00"
   },
   "SECURITY:US:NVMI:2026-11-23": {
     "market": "US",
@@ -220107,13 +220107,13 @@
     "market": "US",
     "ticker": "MA",
     "valuation_anchor_date": "2026-11-23",
-    "trade_date": "2026-11-20",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
+    "trade_date": "2026-11-23",
+    "return_pct": 1.5809076232036867,
+    "status": "traded",
+    "source": "ak_stock_us_daily",
     "calendar_is_open": true,
-    "error": "trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T08:00:58+08:00"
+    "error": "",
+    "fetched_at": "2026-11-24T09:03:34+08:00"
   },
   "SECURITY:US:P:2026-11-23": {
     "market": "US",
@@ -220215,13 +220215,13 @@
     "market": "US",
     "ticker": "VLO",
     "valuation_anchor_date": "2026-11-23",
-    "trade_date": "2026-11-20",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
+    "trade_date": "2026-11-23",
+    "return_pct": -1.4303668681548976,
+    "status": "traded",
+    "source": "ak_stock_us_daily",
     "calendar_is_open": true,
-    "error": "trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T08:01:58+08:00"
+    "error": "",
+    "fetched_at": "2026-11-24T09:03:37+08:00"
   },
   "SECURITY:US:DINO:2026-11-23": {
     "market": "US",
@@ -220263,25 +220263,25 @@
     "market": "US",
     "ticker": "PARR",
     "valuation_anchor_date": "2026-11-23",
-    "trade_date": "2026-11-20",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
+    "trade_date": "2026-11-23",
+    "return_pct": -0.18888713993390205,
+    "status": "traded",
+    "source": "ak_stock_us_daily",
     "calendar_is_open": true,
-    "error": "trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T08:02:02+08:00"
+    "error": "",
+    "fetched_at": "2026-11-24T09:03:38+08:00"
   },
   "SECURITY:US:PSX:2026-11-23": {
     "market": "US",
     "ticker": "PSX",
     "valuation_anchor_date": "2026-11-23",
-    "trade_date": "2026-11-20",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
+    "trade_date": "2026-11-23",
+    "return_pct": -0.881627877825597,
+    "status": "traded",
+    "source": "ak_stock_us_daily",
     "calendar_is_open": true,
-    "error": "trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T08:02:06+08:00"
+    "error": "",
+    "fetched_at": "2026-11-24T09:03:40+08:00"
   },
   "SECURITY:US:MUR:2026-11-23": {
     "market": "US",
@@ -220299,13 +220299,13 @@
     "market": "US",
     "ticker": "CVX",
     "valuation_anchor_date": "2026-11-23",
-    "trade_date": "2026-11-20",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
+    "trade_date": "2026-11-23",
+    "return_pct": -1.0558141767049056,
+    "status": "traded",
+    "source": "ak_stock_us_daily",
     "calendar_is_open": true,
-    "error": "trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T08:02:10+08:00"
+    "error": "",
+    "fetched_at": "2026-11-24T09:03:42+08:00"
   },
   "SECURITY:US:DK:2026-11-23": {
     "market": "US",
@@ -220347,13 +220347,13 @@
     "market": "US",
     "ticker": "EOG",
     "valuation_anchor_date": "2026-11-23",
-    "trade_date": "2026-11-20",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
+    "trade_date": "2026-11-23",
+    "return_pct": -2.1938088829071223,
+    "status": "traded",
+    "source": "ak_stock_us_daily",
     "calendar_is_open": true,
-    "error": "trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-    "fetched_at": "2026-11-24T08:01:47+08:00"
+    "error": "",
+    "fetched_at": "2026-11-24T09:03:44+08:00"
   },
   "SECURITY:US:FANG:2026-11-23": {
     "market": "US",
@@ -220497,7 +220497,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-24T08:02:24+08:00"
+    "fetched_at": "2026-11-24T09:03:46+08:00"
   },
   "SECURITY:US:CAT:2026-11-23": {
     "market": "US",

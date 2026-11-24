@@ -315905,12 +315905,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 66.86099999999999,
-      "is_final": false,
-      "estimate_return_pct": 11.831611252049521,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 14.10511229732973,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -315924,9 +315924,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 33.13900000000001,
       "residual_benchmark_weight_pct": 33.13900000000001,
       "boosted_valid_holding_weight_pct": 66.86099999999999,
@@ -315943,18 +315943,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 58.14%，其中行情有效 58.14%，行情失败 0.00%，未披露仓位 41.86%；有效持仓放大系数 1.15，实际有效估算权重 66.86%，从基准补偿仓位转移 8.72% 给有效持仓；补偿仓位 33.14% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 58.14%，其中行情有效 58.14%，行情失败 0.00%，未披露仓位 41.86%；有效持仓放大系数 1.15，实际有效估算权重 66.86%，从基准补偿仓位转移 8.72% 给有效持仓；补偿仓位 33.14% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:002891:2026-11-23"
     },
@@ -315965,7 +315964,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -316013,7 +316012,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 43.26%，其中行情有效 43.26%，行情失败 0.00%，未披露仓位 56.74%；有效持仓放大系数 1.15，实际有效估算权重 49.75%，从基准补偿仓位转移 6.49% 给有效持仓；补偿仓位 50.25% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:164212:2026-11-23"
     },
@@ -316024,7 +316023,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -316072,7 +316071,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 69.74%，其中行情有效 69.74%，行情失败 0.00%，未披露仓位 30.26%；有效持仓放大系数 1.15，实际有效估算权重 80.20%，从基准补偿仓位转移 10.46% 给有效持仓；补偿仓位 19.80% 使用 标普500(2026-11-23) +4.7288% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:012868:2026-11-23"
     },
@@ -316083,12 +316082,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 73.59999999999998,
-      "is_final": false,
-      "estimate_return_pct": 9.654126794689844,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 11.465298755080852,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316102,9 +316101,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 26.40000000000002,
       "residual_benchmark_weight_pct": 26.40000000000002,
       "boosted_valid_holding_weight_pct": 73.59999999999998,
@@ -316127,7 +316126,7 @@
       },
       "market_status": {
         "KR": "traded",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "KR": "2026-11-23",
@@ -316135,11 +316134,10 @@
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 64.00%，其中行情有效 64.00%，行情失败 0.00%，未披露仓位 36.00%；有效持仓放大系数 1.15，实际有效估算权重 73.60%，从基准补偿仓位转移 9.60% 给有效持仓；补偿仓位 26.40% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 64.00%，其中行情有效 64.00%，行情失败 0.00%，未披露仓位 36.00%；有效持仓放大系数 1.15，实际有效估算权重 73.60%，从基准补偿仓位转移 9.60% 给有效持仓；补偿仓位 26.40% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:539002:2026-11-23"
     },
@@ -316150,12 +316148,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 58.35099999999999,
-      "is_final": false,
-      "estimate_return_pct": 8.900174179954032,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 11.757503762466342,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316169,9 +316167,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 41.64900000000001,
       "residual_benchmark_weight_pct": 41.64900000000001,
       "boosted_valid_holding_weight_pct": 58.35099999999999,
@@ -316188,18 +316186,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 50.74%，其中行情有效 50.74%，行情失败 0.00%，未披露仓位 49.26%；有效持仓放大系数 1.15，实际有效估算权重 58.35%，从基准补偿仓位转移 7.61% 给有效持仓；补偿仓位 41.65% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 50.74%，其中行情有效 50.74%，行情失败 0.00%，未披露仓位 49.26%；有效持仓放大系数 1.15，实际有效估算权重 58.35%，从基准补偿仓位转移 7.61% 给有效持仓；补偿仓位 41.65% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:008254:2026-11-23"
     },
@@ -316210,7 +316207,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -316265,7 +316262,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 45.62%，其中行情有效 45.62%，行情失败 0.00%，未披露仓位 54.38%；有效持仓放大系数 1.15，实际有效估算权重 52.46%，从基准补偿仓位转移 6.84% 给有效持仓；补偿仓位 47.54% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:017072:2026-11-23"
     },
@@ -316276,7 +316273,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -316324,7 +316321,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 40.26%，其中行情有效 40.26%，行情失败 0.00%，未披露仓位 59.74%；有效持仓放大系数 1.15，实际有效估算权重 46.30%，从基准补偿仓位转移 6.04% 给有效持仓；补偿仓位 53.70% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:080006:2026-11-23"
     },
@@ -316335,7 +316332,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -316390,7 +316387,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 28.39%，其中行情有效 28.39%，行情失败 0.00%，未披露仓位 71.61%；有效持仓放大系数 1.15，实际有效估算权重 32.65%，从基准补偿仓位转移 4.26% 给有效持仓；补偿仓位 67.35% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:018229:2026-11-23"
     },
@@ -316401,7 +316398,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -316449,7 +316446,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 74.02%，其中行情有效 74.02%，行情失败 0.00%，未披露仓位 25.98%；有效持仓放大系数 1.15，实际有效估算权重 85.12%，从基准补偿仓位转移 11.10% 给有效持仓；补偿仓位 14.88% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:017145:2026-11-23"
     },
@@ -316460,12 +316457,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 77.42949999999999,
-      "is_final": false,
-      "estimate_return_pct": 8.442033775205909,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 9.990482893842469,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316479,9 +316476,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 22.57050000000001,
       "residual_benchmark_weight_pct": 22.57050000000001,
       "boosted_valid_holding_weight_pct": 77.42949999999999,
@@ -316498,18 +316495,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 67.33%，其中行情有效 67.33%，行情失败 0.00%，未披露仓位 32.67%；有效持仓放大系数 1.15，实际有效估算权重 77.43%，从基准补偿仓位转移 10.10% 给有效持仓；补偿仓位 22.57% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 67.33%，其中行情有效 67.33%，行情失败 0.00%，未披露仓位 32.67%；有效持仓放大系数 1.15，实际有效估算权重 77.43%，从基准补偿仓位转移 10.10% 给有效持仓；补偿仓位 22.57% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:017437:2026-11-23"
     },
@@ -316520,31 +316516,31 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 51.67099999999999,
-      "is_final": false,
-      "estimate_return_pct": 8.193356286526363,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 11.606349143898445,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
       "raw_weight_sum_pct": 53.12,
       "raw_holding_weight_sum_pct": 53.12,
-      "available_raw_weight_sum_pct": 48.739999999999995,
-      "valid_holding_weight_pct": 48.739999999999995,
-      "failed_raw_weight_sum_pct": 4.38,
+      "available_raw_weight_sum_pct": 53.12,
+      "valid_holding_weight_pct": 53.12,
+      "failed_raw_weight_sum_pct": 0.0,
       "estimated_weight_sum_pct": null,
       "residual_benchmark_label": "纳斯达克100(2026-11-23)",
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
-      "residual_weight_pct": 43.94900000000001,
-      "residual_benchmark_weight_pct": 43.94900000000001,
-      "boosted_valid_holding_weight_pct": 56.05099999999999,
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
+      "residual_weight_pct": 38.912000000000006,
+      "residual_benchmark_weight_pct": 38.912000000000006,
+      "boosted_valid_holding_weight_pct": 61.087999999999994,
       "holding_boost": 1.15,
       "zero_stale_cn_hk_returns": true,
       "stale_market_estimate_date": "2026-11-23",
@@ -316558,19 +316554,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "康宁(GLW) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 53.12%，其中行情有效 48.74%，行情失败 4.38%，未披露仓位 46.88%；有效持仓放大系数 1.15，实际有效估算权重 56.05%，从基准补偿仓位转移 7.31% 给有效持仓；补偿仓位 43.95% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 53.12%，其中行情有效 53.12%，行情失败 0.00%，未披露仓位 46.88%；有效持仓放大系数 1.15，实际有效估算权重 61.09%，从基准补偿仓位转移 7.97% 给有效持仓；补偿仓位 38.91% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:021842:2026-11-23"
     },
@@ -316581,12 +316575,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 62.34149999999999,
-      "is_final": false,
-      "estimate_return_pct": 8.142790533109325,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 10.726351869108745,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316600,9 +316594,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 37.65850000000001,
       "residual_benchmark_weight_pct": 37.65850000000001,
       "boosted_valid_holding_weight_pct": 62.34149999999999,
@@ -316625,7 +316619,7 @@
       },
       "market_status": {
         "CN": "traded",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "CN": "2026-11-23",
@@ -316633,11 +316627,10 @@
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 54.21%，其中行情有效 54.21%，行情失败 0.00%，未披露仓位 45.79%；有效持仓放大系数 1.15，实际有效估算权重 62.34%，从基准补偿仓位转移 8.13% 给有效持仓；补偿仓位 37.66% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 54.21%，其中行情有效 54.21%，行情失败 0.00%，未披露仓位 45.79%；有效持仓放大系数 1.15，实际有效估算权重 62.34%，从基准补偿仓位转移 8.13% 给有效持仓；补偿仓位 37.66% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:015205:2026-11-23"
     },
@@ -316648,12 +316641,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 51.519999999999996,
-      "is_final": false,
-      "estimate_return_pct": 7.816245642082921,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 11.142215969346404,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316667,9 +316660,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 48.480000000000004,
       "residual_benchmark_weight_pct": 48.480000000000004,
       "boosted_valid_holding_weight_pct": 51.519999999999996,
@@ -316692,7 +316685,7 @@
       },
       "market_status": {
         "CN": "traded",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "CN": "2026-11-23",
@@ -316700,11 +316693,10 @@
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 44.80%，其中行情有效 44.80%，行情失败 0.00%，未披露仓位 55.20%；有效持仓放大系数 1.15，实际有效估算权重 51.52%，从基准补偿仓位转移 6.72% 给有效持仓；补偿仓位 48.48% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 44.80%，其中行情有效 44.80%，行情失败 0.00%，未披露仓位 55.20%；有效持仓放大系数 1.15，实际有效估算权重 51.52%，从基准补偿仓位转移 6.72% 给有效持仓；补偿仓位 48.48% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:012922:2026-11-23"
     },
@@ -316715,12 +316707,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 60.7545,
-      "is_final": false,
-      "estimate_return_pct": 7.742365021707881,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 10.434802490326259,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316734,9 +316726,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 39.2455,
       "residual_benchmark_weight_pct": 39.2455,
       "boosted_valid_holding_weight_pct": 60.7545,
@@ -316753,18 +316745,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 52.83%，其中行情有效 52.83%，行情失败 0.00%，未披露仓位 47.17%；有效持仓放大系数 1.15，实际有效估算权重 60.75%，从基准补偿仓位转移 7.92% 给有效持仓；补偿仓位 39.25% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 52.83%，其中行情有效 52.83%，行情失败 0.00%，未披露仓位 47.17%；有效持仓放大系数 1.15，实际有效估算权重 60.75%，从基准补偿仓位转移 7.92% 给有效持仓；补偿仓位 39.25% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:018036:2026-11-23"
     },
@@ -316775,12 +316766,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 65.29699999999998,
-      "is_final": false,
-      "estimate_return_pct": 7.374535551542055,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 9.755334814475733,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316794,9 +316785,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 34.70300000000002,
       "residual_benchmark_weight_pct": 34.70300000000002,
       "boosted_valid_holding_weight_pct": 65.29699999999998,
@@ -316813,18 +316804,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 56.78%，其中行情有效 56.78%，行情失败 0.00%，未披露仓位 43.22%；有效持仓放大系数 1.15，实际有效估算权重 65.30%，从基准补偿仓位转移 8.52% 给有效持仓；补偿仓位 34.70% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 56.78%，其中行情有效 56.78%，行情失败 0.00%，未披露仓位 43.22%；有效持仓放大系数 1.15，实际有效估算权重 65.30%，从基准补偿仓位转移 8.52% 给有效持仓；补偿仓位 34.70% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:016702:2026-11-23"
     },
@@ -316835,7 +316825,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "partial",
       "data_status": "partial",
       "completeness_score": 98.62,
@@ -316891,7 +316881,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 3.63%，其中行情有效 2.25%，行情失败 1.38%，未披露仓位 96.37%；有效持仓放大系数 1.15，实际有效估算权重 2.59%，从基准补偿仓位转移 0.34% 给有效持仓；补偿仓位 97.41% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:163813:2026-11-23"
     },
@@ -316902,12 +316892,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 76.13,
-      "is_final": false,
-      "estimate_return_pct": 6.700507411993081,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 8.338108726179948,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -316921,9 +316911,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 23.870000000000005,
       "residual_benchmark_weight_pct": 23.870000000000005,
       "boosted_valid_holding_weight_pct": 76.13,
@@ -316958,7 +316948,7 @@
         "CN": "traded",
         "HK": "traded",
         "KR": "traded",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "CN": "2026-11-23",
@@ -316968,11 +316958,10 @@
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 66.20%，其中行情有效 66.20%，行情失败 0.00%，未披露仓位 33.80%；有效持仓放大系数 1.15，实际有效估算权重 76.13%，从基准补偿仓位转移 9.93% 给有效持仓；补偿仓位 23.87% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 66.20%，其中行情有效 66.20%，行情失败 0.00%，未披露仓位 33.80%；有效持仓放大系数 1.15，实际有效估算权重 76.13%，从基准补偿仓位转移 9.93% 给有效持仓；补偿仓位 23.87% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:022184:2026-11-23"
     },
@@ -316983,12 +316972,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 55.95899999999999,
-      "is_final": false,
-      "estimate_return_pct": 6.603590645296403,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 9.625023384219897,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317002,9 +316991,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 44.04100000000001,
       "residual_benchmark_weight_pct": 44.04100000000001,
       "boosted_valid_holding_weight_pct": 55.95899999999999,
@@ -317021,18 +317010,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 48.66%，其中行情有效 48.66%，行情失败 0.00%，未披露仓位 51.34%；有效持仓放大系数 1.15，实际有效估算权重 55.96%，从基准补偿仓位转移 7.30% 给有效持仓；补偿仓位 44.04% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 48.66%，其中行情有效 48.66%，行情失败 0.00%，未披露仓位 51.34%；有效持仓放大系数 1.15，实际有效估算权重 55.96%，从基准补偿仓位转移 7.30% 给有效持仓；补偿仓位 44.04% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:015202:2026-11-23"
     },
@@ -317043,7 +317031,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -317098,7 +317086,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 17.67%，其中行情有效 17.67%，行情失败 0.00%，未披露仓位 82.33%；有效持仓放大系数 1.15，实际有效估算权重 20.32%，从基准补偿仓位转移 2.65% 给有效持仓；补偿仓位 79.68% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:019231:2026-11-23"
     },
@@ -317109,12 +317097,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 44.635,
+      "data_status": "partial",
+      "completeness_score": 95.07,
       "is_final": false,
-      "estimate_return_pct": 5.551588021158145,
+      "estimate_return_pct": 9.011681120488461,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317128,9 +317116,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 50.434999999999995,
       "residual_benchmark_weight_pct": 50.434999999999995,
       "boosted_valid_holding_weight_pct": 49.565000000000005,
@@ -317159,7 +317147,7 @@
       "market_status": {
         "KR": "traded",
         "UNKNOWN": "missing",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "KR": "2026-11-23",
@@ -317169,11 +317157,10 @@
       "source": "anchor_daily",
       "warnings": [
         "KIOXIA(285A) 所属市场 UNKNOWN 在估值锚点 2026-11-23 状态为 missing，本次贡献暂按 0% 计入；未配置交易日历: market=UNKNOWN",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 48.03%，其中行情有效 43.10%，行情失败 4.93%，未披露仓位 51.97%；有效持仓放大系数 1.15，实际有效估算权重 49.57%，从基准补偿仓位转移 6.46% 给有效持仓；补偿仓位 50.43% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 48.03%，其中行情有效 43.10%，行情失败 4.93%，未披露仓位 51.97%；有效持仓放大系数 1.15，实际有效估算权重 49.57%，从基准补偿仓位转移 6.46% 给有效持仓；补偿仓位 50.43% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:006555:2026-11-23"
     },
@@ -317184,7 +317171,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -317232,7 +317219,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 64.27%，其中行情有效 64.27%，行情失败 0.00%，未披露仓位 35.73%；有效持仓放大系数 1.15，实际有效估算权重 73.91%，从基准补偿仓位转移 9.64% 给有效持仓；补偿仓位 26.09% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:009975:2026-11-23"
     },
@@ -317243,7 +317230,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -317291,7 +317278,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 12.04%，其中行情有效 12.04%，行情失败 0.00%，未披露仓位 87.96%；有效持仓放大系数 1.15，实际有效估算权重 13.85%，从基准补偿仓位转移 1.81% 给有效持仓；补偿仓位 86.15% 使用 标普500(2026-11-23) +4.7288% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:519981:2026-11-23"
     },
@@ -317302,12 +317289,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 40.019999999999996,
-      "is_final": false,
-      "estimate_return_pct": 4.965929623175475,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 9.080857433185038,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317321,9 +317308,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 59.980000000000004,
       "residual_benchmark_weight_pct": 59.980000000000004,
       "boosted_valid_holding_weight_pct": 40.019999999999996,
@@ -317346,7 +317333,7 @@
       },
       "market_status": {
         "CN": "traded",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "CN": "2026-11-23",
@@ -317354,11 +317341,10 @@
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 34.80%，其中行情有效 34.80%，行情失败 0.00%，未披露仓位 65.20%；有效持仓放大系数 1.15，实际有效估算权重 40.02%，从基准补偿仓位转移 5.22% 给有效持仓；补偿仓位 59.98% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 34.80%，其中行情有效 34.80%，行情失败 0.00%，未披露仓位 65.20%；有效持仓放大系数 1.15，实际有效估算权重 40.02%，从基准补偿仓位转移 5.22% 给有效持仓；补偿仓位 59.98% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:017731:2026-11-23"
     },
@@ -317369,12 +317355,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 51.830499999999994,
-      "is_final": false,
-      "estimate_return_pct": 4.931081705435706,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 8.235750180665045,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317388,9 +317374,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 48.169500000000006,
       "residual_benchmark_weight_pct": 48.169500000000006,
       "boosted_valid_holding_weight_pct": 51.830499999999994,
@@ -317407,18 +317393,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 45.07%，其中行情有效 45.07%，行情失败 0.00%，未披露仓位 54.93%；有效持仓放大系数 1.15，实际有效估算权重 51.83%，从基准补偿仓位转移 6.76% 给有效持仓；补偿仓位 48.17% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 45.07%，其中行情有效 45.07%，行情失败 0.00%，未披露仓位 54.93%；有效持仓放大系数 1.15，实际有效估算权重 51.83%，从基准补偿仓位转移 6.76% 给有效持仓；补偿仓位 48.17% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:000043:2026-11-23"
     },
@@ -317429,7 +317414,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -317477,7 +317462,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 2.45%，其中行情有效 2.45%，行情失败 0.00%，未披露仓位 97.55%；有效持仓放大系数 1.15，实际有效估算权重 2.82%，从基准补偿仓位转移 0.37% 给有效持仓；补偿仓位 97.18% 使用 标普500(2026-11-23) +4.7288% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:008401:2026-11-23"
     },
@@ -317488,12 +317473,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 42.607499999999995,
-      "is_final": false,
-      "estimate_return_pct": 4.529096460517592,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 8.466508836909288,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317507,9 +317492,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 57.392500000000005,
       "residual_benchmark_weight_pct": 57.392500000000005,
       "boosted_valid_holding_weight_pct": 42.607499999999995,
@@ -317526,18 +317511,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 37.05%，其中行情有效 37.05%，行情失败 0.00%，未披露仓位 62.95%；有效持仓放大系数 1.15，实际有效估算权重 42.61%，从基准补偿仓位转移 5.56% 给有效持仓；补偿仓位 57.39% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 37.05%，其中行情有效 37.05%，行情失败 0.00%，未披露仓位 62.95%；有效持仓放大系数 1.15，实际有效估算权重 42.61%，从基准补偿仓位转移 5.56% 给有效持仓；补偿仓位 57.39% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:021277:2026-11-23"
     },
@@ -317548,12 +317532,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 26.150999999999996,
-      "is_final": false,
-      "estimate_return_pct": 4.46851260443368,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 9.534923138635019,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317567,9 +317551,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 73.849,
       "residual_benchmark_weight_pct": 73.849,
       "boosted_valid_holding_weight_pct": 26.151,
@@ -317586,18 +317570,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 22.74%，其中行情有效 22.74%，行情失败 0.00%，未披露仓位 77.26%；有效持仓放大系数 1.15，实际有效估算权重 26.15%，从基准补偿仓位转移 3.41% 给有效持仓；补偿仓位 73.85% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 22.74%，其中行情有效 22.74%，行情失败 0.00%，未披露仓位 77.26%；有效持仓放大系数 1.15，实际有效估算权重 26.15%，从基准补偿仓位转移 3.41% 给有效持仓；补偿仓位 73.85% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:024239:2026-11-23"
     },
@@ -317608,7 +317591,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -317656,7 +317639,7 @@
         "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 39.01%，其中行情有效 39.01%，行情失败 0.00%，未披露仓位 60.99%；有效持仓放大系数 1.15，实际有效估算权重 44.86%，从基准补偿仓位转移 5.85% 给有效持仓；补偿仓位 55.14% 使用 生物科技(2026-11-23) +4.5906% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:001092:2026-11-23"
     },
@@ -317667,7 +317650,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -317727,7 +317710,7 @@
       "source": "anchor_daily",
       "warnings": [],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:118001:2026-11-23"
     },
@@ -317738,12 +317721,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 27.438999999999993,
-      "is_final": false,
-      "estimate_return_pct": 3.7122955418709687,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 8.690342838004746,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317757,9 +317740,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 72.561,
       "residual_benchmark_weight_pct": 72.561,
       "boosted_valid_holding_weight_pct": 27.438999999999993,
@@ -317776,18 +317759,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 23.86%，其中行情有效 23.86%，行情失败 0.00%，未披露仓位 76.14%；有效持仓放大系数 1.15，实际有效估算权重 27.44%，从基准补偿仓位转移 3.58% 给有效持仓；补偿仓位 72.56% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 23.86%，其中行情有效 23.86%，行情失败 0.00%，未披露仓位 76.14%；有效持仓放大系数 1.15，实际有效估算权重 27.44%，从基准补偿仓位转移 3.58% 给有效持仓；补偿仓位 72.56% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:017654:2026-11-23"
     },
@@ -317798,31 +317780,31 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 33.716,
-      "is_final": false,
-      "estimate_return_pct": 3.680682922891947,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 7.912555089221247,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
       "raw_weight_sum_pct": 33.88,
       "raw_holding_weight_sum_pct": 33.88,
-      "available_raw_weight_sum_pct": 31.44,
-      "valid_holding_weight_pct": 31.44,
-      "failed_raw_weight_sum_pct": 2.44,
+      "available_raw_weight_sum_pct": 33.88,
+      "valid_holding_weight_pct": 33.88,
+      "failed_raw_weight_sum_pct": 0.0,
       "estimated_weight_sum_pct": null,
       "residual_benchmark_label": "纳斯达克100(2026-11-23)",
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
-      "residual_weight_pct": 63.844,
-      "residual_benchmark_weight_pct": 63.844,
-      "boosted_valid_holding_weight_pct": 36.156,
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
+      "residual_weight_pct": 61.038,
+      "residual_benchmark_weight_pct": 61.038,
+      "boosted_valid_holding_weight_pct": 38.962,
       "holding_boost": 1.15,
       "zero_stale_cn_hk_returns": true,
       "stale_market_estimate_date": "2026-11-23",
@@ -317836,19 +317818,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "万事达(MA) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 33.88%，其中行情有效 31.44%，行情失败 2.44%，未披露仓位 66.12%；有效持仓放大系数 1.15，实际有效估算权重 36.16%，从基准补偿仓位转移 4.72% 给有效持仓；补偿仓位 63.84% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 33.88%，其中行情有效 33.88%，行情失败 0.00%，未披露仓位 66.12%；有效持仓放大系数 1.15，实际有效估算权重 38.96%，从基准补偿仓位转移 5.08% 给有效持仓；补偿仓位 61.04% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:486002:2026-11-23"
     },
@@ -317859,12 +317839,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 33.349999999999994,
-      "is_final": false,
-      "estimate_return_pct": 3.4645288542040844,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 8.037052004206377,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317878,9 +317858,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 66.65,
       "residual_benchmark_weight_pct": 66.65,
       "boosted_valid_holding_weight_pct": 33.349999999999994,
@@ -317897,18 +317877,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 29.00%，其中行情有效 29.00%，行情失败 0.00%，未披露仓位 71.00%；有效持仓放大系数 1.15，实际有效估算权重 33.35%，从基准补偿仓位转移 4.35% 给有效持仓；补偿仓位 66.65% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 29.00%，其中行情有效 29.00%，行情失败 0.00%，未披露仓位 71.00%；有效持仓放大系数 1.15，实际有效估算权重 33.35%，从基准补偿仓位转移 4.35% 给有效持仓；补偿仓位 66.65% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:519696:2026-11-23"
     },
@@ -317919,12 +317898,12 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 31.245499999999993,
-      "is_final": false,
-      "estimate_return_pct": 3.355077152387303,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": 8.071979521732128,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
@@ -317938,9 +317917,9 @@
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
       "residual_weight_pct": 68.75450000000001,
       "residual_benchmark_weight_pct": 68.75450000000001,
       "boosted_valid_holding_weight_pct": 31.2455,
@@ -317969,7 +317948,7 @@
       "market_status": {
         "CN": "traded",
         "KR": "traded",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "CN": "2026-11-23",
@@ -317978,11 +317957,10 @@
       },
       "source": "anchor_daily",
       "warnings": [
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 27.17%，其中行情有效 27.17%，行情失败 0.00%，未披露仓位 72.83%；有效持仓放大系数 1.15，实际有效估算权重 31.25%，从基准补偿仓位转移 4.08% 给有效持仓；补偿仓位 68.75% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 27.17%，其中行情有效 27.17%，行情失败 0.00%，未披露仓位 72.83%；有效持仓放大系数 1.15，实际有效估算权重 31.25%，从基准补偿仓位转移 4.08% 给有效持仓；补偿仓位 68.75% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:013328:2026-11-23"
     },
@@ -317993,31 +317971,31 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 16.864499999999992,
+      "data_status": "partial",
+      "completeness_score": 96.08,
       "is_final": false,
-      "estimate_return_pct": 3.109057836249362,
+      "estimate_return_pct": 8.588548375141528,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
       "raw_weight_sum_pct": 25.770000000000003,
       "raw_holding_weight_sum_pct": 25.770000000000003,
-      "available_raw_weight_sum_pct": 19.83,
-      "valid_holding_weight_pct": 19.83,
-      "failed_raw_weight_sum_pct": 5.9399999999999995,
+      "available_raw_weight_sum_pct": 21.85,
+      "valid_holding_weight_pct": 21.85,
+      "failed_raw_weight_sum_pct": 3.92,
       "estimated_weight_sum_pct": null,
       "residual_benchmark_label": "纳斯达克100(2026-11-23)",
       "residual_benchmark_key": "nasdaq100",
       "residual_benchmark_market": "US",
       "residual_benchmark_ticker": ".NDX",
-      "residual_benchmark_return_pct": 0.0,
-      "residual_benchmark_trade_date": "2026-11-20",
-      "residual_benchmark_status": "stale",
-      "residual_weight_pct": 77.19550000000001,
-      "residual_benchmark_weight_pct": 77.19550000000001,
-      "boosted_valid_holding_weight_pct": 22.804499999999997,
+      "residual_benchmark_return_pct": 6.860499849965929,
+      "residual_benchmark_trade_date": "2026-11-23",
+      "residual_benchmark_status": "traded",
+      "residual_weight_pct": 74.8725,
+      "residual_benchmark_weight_pct": 74.8725,
+      "boosted_valid_holding_weight_pct": 25.1275,
       "holding_boost": 1.15,
       "zero_stale_cn_hk_returns": true,
       "stale_market_estimate_date": "2026-11-23",
@@ -318049,7 +318027,7 @@
         "CN": "traded",
         "HK": "traded",
         "UNKNOWN": "missing",
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "CN": "2026-11-23",
@@ -318060,12 +318038,10 @@
       "source": "anchor_daily",
       "warnings": [
         "铠侠控股株式会社(JP3236330001) 所属市场 UNKNOWN 在估值锚点 2026-11-23 状态为 missing，本次贡献暂按 0% 计入；未配置交易日历: market=UNKNOWN",
-        "康宁(GLW) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 25.77%，其中行情有效 19.83%，行情失败 5.94%，未披露仓位 74.23%；有效持仓放大系数 1.15，实际有效估算权重 22.80%，从基准补偿仓位转移 2.97% 给有效持仓；补偿仓位 77.20% 使用 纳斯达克100(2026-11-23) +0.0000% 估算。",
-        "补偿基准 纳斯达克100(2026-11-23) 在估值锚点 2026-11-23 状态为 stale，补偿仓位贡献暂按 0% 计入。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 25.77%，其中行情有效 21.85%，行情失败 3.92%，未披露仓位 74.23%；有效持仓放大系数 1.15，实际有效估算权重 25.13%，从基准补偿仓位转移 3.28% 给有效持仓；补偿仓位 74.87% 使用 纳斯达克100(2026-11-23) +6.8605% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:016665:2026-11-23"
     },
@@ -318076,7 +318052,7 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
+      "run_time_bj": "2026-11-24T09:03:52",
       "stage": "final",
       "data_status": "complete",
       "completeness_score": 100.0,
@@ -318122,7 +318098,7 @@
       "source": "anchor_daily",
       "warnings": [],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:160140:2026-11-23"
     },
@@ -318133,20 +318109,20 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 89.68,
-      "is_final": false,
-      "estimate_return_pct": -1.720277545208724,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": -1.6288971825771363,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
       "raw_weight_sum_pct": 25.86,
       "raw_holding_weight_sum_pct": 25.86,
-      "available_raw_weight_sum_pct": 15.54,
-      "valid_holding_weight_pct": 15.54,
-      "failed_raw_weight_sum_pct": 10.32,
+      "available_raw_weight_sum_pct": 25.86,
+      "valid_holding_weight_pct": 25.86,
+      "failed_raw_weight_sum_pct": 0.0,
       "estimated_weight_sum_pct": null,
       "residual_benchmark_label": "美国油气开采(XOP)(2026-11-23)",
       "residual_benchmark_key": "us_oil_gas_ep_xop",
@@ -318155,9 +318131,9 @@
       "residual_benchmark_return_pct": -1.6601213852195595,
       "residual_benchmark_trade_date": "2026-11-23",
       "residual_benchmark_status": "traded",
-      "residual_weight_pct": 82.129,
-      "residual_benchmark_weight_pct": 82.129,
-      "boosted_valid_holding_weight_pct": 17.871,
+      "residual_weight_pct": 70.261,
+      "residual_benchmark_weight_pct": 70.261,
+      "boosted_valid_holding_weight_pct": 29.738999999999997,
       "holding_boost": 1.15,
       "zero_stale_cn_hk_returns": true,
       "stale_market_estimate_date": "2026-11-23",
@@ -318171,21 +318147,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "瓦莱罗能源(VLO) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "Par Pacific Holdings Inc(PARR) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "Phillips 66(PSX) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "雪佛龙(CVX) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 25.86%，其中行情有效 15.54%，行情失败 10.32%，未披露仓位 74.14%；有效持仓放大系数 1.15，实际有效估算权重 17.87%，从基准补偿仓位转移 2.33% 给有效持仓；补偿仓位 82.13% 使用 美国油气开采(XOP)(2026-11-23) -1.6601% 估算。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 25.86%，其中行情有效 25.86%，行情失败 0.00%，未披露仓位 74.14%；有效持仓放大系数 1.15，实际有效估算权重 29.74%，从基准补偿仓位转移 3.88% 给有效持仓；补偿仓位 70.26% 使用 美国油气开采(XOP)(2026-11-23) -1.6601% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:018853:2026-11-23"
     },
@@ -318196,20 +318168,20 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 89.37,
-      "is_final": false,
-      "estimate_return_pct": -1.7222317438745973,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": -1.6280837902519902,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
       "raw_weight_sum_pct": 26.630000000000003,
       "raw_holding_weight_sum_pct": 26.630000000000003,
-      "available_raw_weight_sum_pct": 15.999999999999998,
-      "valid_holding_weight_pct": 15.999999999999998,
-      "failed_raw_weight_sum_pct": 10.629999999999999,
+      "available_raw_weight_sum_pct": 26.630000000000003,
+      "valid_holding_weight_pct": 26.630000000000003,
+      "failed_raw_weight_sum_pct": 0.0,
       "estimated_weight_sum_pct": null,
       "residual_benchmark_label": "美国油气开采(XOP)(2026-11-23)",
       "residual_benchmark_key": "us_oil_gas_ep_xop",
@@ -318218,9 +318190,9 @@
       "residual_benchmark_return_pct": -1.6601213852195595,
       "residual_benchmark_trade_date": "2026-11-23",
       "residual_benchmark_status": "traded",
-      "residual_weight_pct": 81.60000000000001,
-      "residual_benchmark_weight_pct": 81.60000000000001,
-      "boosted_valid_holding_weight_pct": 18.399999999999995,
+      "residual_weight_pct": 69.3755,
+      "residual_benchmark_weight_pct": 69.3755,
+      "boosted_valid_holding_weight_pct": 30.6245,
       "holding_boost": 1.15,
       "zero_stale_cn_hk_returns": true,
       "stale_market_estimate_date": "2026-11-23",
@@ -318234,21 +318206,17 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "瓦莱罗能源(VLO) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "Par Pacific Holdings Inc(PARR) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "Phillips 66(PSX) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "雪佛龙(CVX) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 26.63%，其中行情有效 16.00%，行情失败 10.63%，未披露仓位 73.37%；有效持仓放大系数 1.15，实际有效估算权重 18.40%，从基准补偿仓位转移 2.40% 给有效持仓；补偿仓位 81.60% 使用 美国油气开采(XOP)(2026-11-23) -1.6601% 估算。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 26.63%，其中行情有效 26.63%，行情失败 0.00%，未披露仓位 73.37%；有效持仓放大系数 1.15，实际有效估算权重 30.62%，从基准补偿仓位转移 3.99% 给有效持仓；补偿仓位 69.38% 使用 美国油气开采(XOP)(2026-11-23) -1.6601% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:007844:2026-11-23"
     },
@@ -318259,20 +318227,20 @@
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:19",
-      "stage": "partial",
-      "data_status": "stale",
-      "completeness_score": 79.99000000000001,
-      "is_final": false,
-      "estimate_return_pct": -1.9742360162387986,
+      "run_time_bj": "2026-11-24T09:03:52",
+      "stage": "final",
+      "data_status": "complete",
+      "completeness_score": 100.0,
+      "is_final": true,
+      "estimate_return_pct": -1.9300406442453164,
       "method": "stock_boosted_raw_plus_residual_benchmark",
       "valuation_mode": "last_close",
       "effective_valuation_mode": "last_close",
       "raw_weight_sum_pct": 64.24000000000001,
       "raw_holding_weight_sum_pct": 64.24000000000001,
-      "available_raw_weight_sum_pct": 44.230000000000004,
-      "valid_holding_weight_pct": 44.230000000000004,
-      "failed_raw_weight_sum_pct": 20.009999999999998,
+      "available_raw_weight_sum_pct": 64.24000000000001,
+      "valid_holding_weight_pct": 64.24000000000001,
+      "failed_raw_weight_sum_pct": 0.0,
       "estimated_weight_sum_pct": null,
       "residual_benchmark_label": "美国油气开采(XOP)(2026-11-23)",
       "residual_benchmark_key": "us_oil_gas_ep_xop",
@@ -318281,9 +318249,9 @@
       "residual_benchmark_return_pct": -1.6601213852195595,
       "residual_benchmark_trade_date": "2026-11-23",
       "residual_benchmark_status": "traded",
-      "residual_weight_pct": 49.1355,
-      "residual_benchmark_weight_pct": 49.1355,
-      "boosted_valid_holding_weight_pct": 50.8645,
+      "residual_weight_pct": 26.123999999999995,
+      "residual_benchmark_weight_pct": 26.123999999999995,
+      "boosted_valid_holding_weight_pct": 73.876,
       "holding_boost": 1.15,
       "zero_stale_cn_hk_returns": true,
       "stale_market_estimate_date": "2026-11-23",
@@ -318297,25 +318265,22 @@
         }
       },
       "market_status": {
-        "US": "stale"
+        "US": "traded"
       },
       "market_trade_dates": {
         "US": "2026-11-23"
       },
       "source": "anchor_daily",
       "warnings": [
-        "瓦莱罗能源(VLO) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "Phillips 66(PSX) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "EOG能源(EOG) 所属市场 US 在估值锚点 2026-11-23 状态为 stale，本次贡献暂按 0% 计入；trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 64.24%，其中行情有效 44.23%，行情失败 20.01%，未披露仓位 35.76%；有效持仓放大系数 1.15，实际有效估算权重 50.86%，从基准补偿仓位转移 6.63% 给有效持仓；补偿仓位 49.14% 使用 美国油气开采(XOP)(2026-11-23) -1.6601% 估算。"
+        "已启用海外股票持仓增强补偿口径：已披露前N大持仓合计 64.24%，其中行情有效 64.24%，行情失败 0.00%，未披露仓位 35.76%；有效持仓放大系数 1.15，实际有效估算权重 73.88%，从基准补偿仓位转移 9.64% 给有效持仓；补偿仓位 26.12% 使用 美国油气开采(XOP)(2026-11-23) -1.6601% 估算。"
       ],
       "holding_quarter": "2026年3季度股票投资明细",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "cache_key": "overseas:006679:2026-11-23"
     }
   },
-  "updated_at": "2026-11-24T08:03:23",
+  "updated_at": "2026-11-24T09:03:56",
   "benchmark_records": {
     "benchmark:.INX:2026-05-08": {
       "market_group": "overseas",
@@ -341671,20 +341636,20 @@
       "order": 1,
       "valuation_date": "2026-11-23",
       "valuation_anchor_date": "2026-11-23",
-      "trade_date": "2026-11-20",
+      "trade_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:23",
-      "stage": "partial",
-      "data_status": "failed",
-      "is_final": false,
-      "return_pct": null,
+      "run_time_bj": "2026-11-24T09:03:56",
+      "stage": "final",
+      "data_status": "complete",
+      "is_final": true,
+      "return_pct": 6.860499849965929,
       "value": null,
       "display_value": "",
       "value_type": "return_pct",
-      "status": "stale",
-      "source": "rsi_module_index_daily_trade_date_older_than_anchor",
+      "status": "traded",
+      "source": "rsi_module_index_daily",
       "error": "",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "display_in_daily_fund": true,
       "display_in_holidays": true,
@@ -341702,7 +341667,7 @@
       "valuation_anchor_date": "2026-11-23",
       "trade_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:23",
+      "run_time_bj": "2026-11-24T09:03:56",
       "stage": "final",
       "data_status": "complete",
       "is_final": true,
@@ -341713,7 +341678,7 @@
       "status": "traded",
       "source": "rsi_module_index_daily",
       "error": "",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "display_in_daily_fund": true,
       "display_in_holidays": true,
@@ -341731,7 +341696,7 @@
       "valuation_anchor_date": "2026-11-23",
       "trade_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:23",
+      "run_time_bj": "2026-11-24T09:03:56",
       "stage": "final",
       "data_status": "complete",
       "is_final": true,
@@ -341742,7 +341707,7 @@
       "status": "traded",
       "source": "ak_stock_us_daily",
       "error": "",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "display_in_daily_fund": true,
       "display_in_holidays": true,
@@ -341760,7 +341725,7 @@
       "valuation_anchor_date": "2026-11-23",
       "trade_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:23",
+      "run_time_bj": "2026-11-24T09:03:56",
       "stage": "final",
       "data_status": "complete",
       "is_final": true,
@@ -341771,7 +341736,7 @@
       "status": "traded",
       "source": "rsi_module_index_daily",
       "error": "",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "display_in_daily_fund": true,
       "display_in_holidays": true,
@@ -341789,7 +341754,7 @@
       "valuation_anchor_date": "2026-11-23",
       "trade_date": "2026-11-23",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:23",
+      "run_time_bj": "2026-11-24T09:03:56",
       "stage": "final",
       "data_status": "complete",
       "is_final": true,
@@ -341800,7 +341765,7 @@
       "status": "traded",
       "source": "ak_futures_foreign_hist_sina",
       "error": "",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "display_in_daily_fund": true,
       "display_in_holidays": true,
@@ -341818,7 +341783,7 @@
       "valuation_anchor_date": "2026-11-23",
       "trade_date": "2026-11-20",
       "run_date_bj": "2026-11-24",
-      "run_time_bj": "2026-11-24T08:03:23",
+      "run_time_bj": "2026-11-24T09:03:56",
       "stage": "partial",
       "data_status": "stale",
       "is_final": false,
@@ -341829,7 +341794,7 @@
       "status": "stale",
       "source": "CBOE",
       "error": "VIX trade_date=2026-11-20 与 valuation_anchor_date=2026-11-23 不一致",
-      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 07:58:15",
+      "table_title": "海外市场收益率预估 估值日：2026-11-23 生成：2026-11-24 09:03:03",
       "output_file": "output/haiwai_fund.png",
       "display_in_daily_fund": true,
       "display_in_holidays": false,
