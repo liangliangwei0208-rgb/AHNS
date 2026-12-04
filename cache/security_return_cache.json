@@ -205814,21 +205814,6 @@
     "error": "",
     "fetched_at": "2026-11-12T07:51:14+08:00"
   },
-  "SECURITY:VIX_LEVEL:VIX:2026-11-11": {
-    "market": "VIX_LEVEL",
-    "ticker": "VIX",
-    "valuation_anchor_date": "2026-11-11",
-    "trade_date": "2026-11-10",
-    "return_pct": null,
-    "status": "stale",
-    "source": "CBOE",
-    "calendar_is_open": null,
-    "error": "VIX trade_date=2026-11-10 与 valuation_anchor_date=2026-11-11 不一致",
-    "fetched_at": "2026-11-12T08:06:19+08:00",
-    "value": 19.46,
-    "display_value": "19.46",
-    "value_type": "level"
-  },
   "SECURITY:US:META:2026-11-11": {
     "market": "US",
     "ticker": "META",
@@ -206237,18 +206222,6 @@
     "error": "",
     "fetched_at": "2026-11-12T07:52:52+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-11-11": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-11-11",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-12T08:06:52+08:00"
-  },
   "SECURITY:HK:02476:2026-11-11": {
     "market": "HK",
     "ticker": "02476",
@@ -206344,18 +206317,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-12T07:53:23+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-11-11": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-11-11",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-12T08:06:56+08:00"
   },
   "SECURITY:US:NVMI:2026-11-11": {
     "market": "US",
@@ -206512,18 +206473,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-12T07:53:56+08:00"
-  },
-  "SECURITY:US:BIIB:2026-11-11": {
-    "market": "US",
-    "ticker": "BIIB",
-    "valuation_anchor_date": "2026-11-11",
-    "trade_date": "2026-11-10",
-    "return_pct": 0.0,
-    "status": "stale",
-    "source": "ak_stock_us_daily_trade_date_older_than_anchor",
-    "calendar_is_open": true,
-    "error": "trade_date=2026-11-10 与 valuation_anchor_date=2026-11-11 不一致",
-    "fetched_at": "2026-11-12T08:07:06+08:00"
   },
   "SECURITY:US:UTHR:2026-11-11": {
     "market": "US",
@@ -206992,18 +206941,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-12T07:55:54+08:00"
-  },
-  "SECURITY:UNKNOWN:BRK_B:2026-11-11": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-11-11",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-12T08:07:23+08:00"
   },
   "SECURITY:US:CAT:2026-11-11": {
     "market": "US",
@@ -207896,18 +207833,6 @@
     "error": "",
     "fetched_at": "2026-11-13T09:04:31+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-11-12": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-11-12",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-13T12:51:15+08:00"
-  },
   "SECURITY:HK:02476:2026-11-12": {
     "market": "HK",
     "ticker": "02476",
@@ -208003,18 +207928,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-13T09:04:45+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-11-12": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-11-12",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-13T12:51:18+08:00"
   },
   "SECURITY:US:NVMI:2026-11-12": {
     "market": "US",
@@ -208651,18 +208564,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-13T09:06:05+08:00"
-  },
-  "SECURITY:UNKNOWN:BRK_B:2026-11-12": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-11-12",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-13T12:51:26+08:00"
   },
   "SECURITY:US:CAT:2026-11-12": {
     "market": "US",
@@ -209555,18 +209456,6 @@
     "error": "",
     "fetched_at": "2026-11-14T09:21:29+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-11-13": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-11-13",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-16T12:39:33+08:00"
-  },
   "SECURITY:HK:02476:2026-11-13": {
     "market": "HK",
     "ticker": "02476",
@@ -209662,18 +209551,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-14T09:21:42+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-11-13": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-11-13",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-16T12:39:36+08:00"
   },
   "SECURITY:US:NVMI:2026-11-13": {
     "market": "US",
@@ -210310,18 +210187,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-14T09:22:59+08:00"
-  },
-  "SECURITY:UNKNOWN:BRK_B:2026-11-13": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-11-13",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-16T12:39:44+08:00"
   },
   "SECURITY:US:CAT:2026-11-13": {
     "market": "US",
@@ -211214,18 +211079,6 @@
     "error": "",
     "fetched_at": "2026-11-17T08:44:58+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-11-16": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-11-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-17T11:49:09+08:00"
-  },
   "SECURITY:HK:02476:2026-11-16": {
     "market": "HK",
     "ticker": "02476",
@@ -211321,18 +211174,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-17T08:45:12+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-11-16": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-11-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-17T11:49:12+08:00"
   },
   "SECURITY:US:NVMI:2026-11-16": {
     "market": "US",
@@ -211970,18 +211811,6 @@
     "error": "",
     "fetched_at": "2026-11-17T08:46:32+08:00"
   },
-  "SECURITY:UNKNOWN:BRK_B:2026-11-16": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-11-16",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-17T11:49:21+08:00"
-  },
   "SECURITY:US:CAT:2026-11-16": {
     "market": "US",
     "ticker": "CAT",
@@ -212450,21 +212279,6 @@
     "error": "",
     "fetched_at": "2026-11-18T08:35:03+08:00"
   },
-  "SECURITY:VIX_LEVEL:VIX:2026-11-17": {
-    "market": "VIX_LEVEL",
-    "ticker": "VIX",
-    "valuation_anchor_date": "2026-11-17",
-    "trade_date": "2026-11-16",
-    "return_pct": null,
-    "status": "stale",
-    "source": "CBOE",
-    "calendar_is_open": null,
-    "error": "VIX trade_date=2026-11-16 与 valuation_anchor_date=2026-11-17 不一致",
-    "fetched_at": "2026-11-18T08:35:11+08:00",
-    "value": 22.91,
-    "display_value": "22.91",
-    "value_type": "level"
-  },
   "SECURITY:US:META:2026-11-17": {
     "market": "US",
     "ticker": "META",
@@ -212873,18 +212687,6 @@
     "error": "",
     "fetched_at": "2026-11-18T08:36:19+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-11-17": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-11-17",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-18T08:36:20+08:00"
-  },
   "SECURITY:HK:02476:2026-11-17": {
     "market": "HK",
     "ticker": "02476",
@@ -212980,18 +212782,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-18T08:36:31+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-11-17": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-11-17",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-18T08:36:32+08:00"
   },
   "SECURITY:US:NVMI:2026-11-17": {
     "market": "US",
@@ -213629,18 +213419,6 @@
     "error": "",
     "fetched_at": "2026-11-18T08:37:50+08:00"
   },
-  "SECURITY:UNKNOWN:BRK_B:2026-11-17": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-11-17",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-18T08:37:51+08:00"
-  },
   "SECURITY:US:CAT:2026-11-17": {
     "market": "US",
     "ticker": "CAT",
@@ -214109,21 +213887,6 @@
     "error": "",
     "fetched_at": "2026-11-19T08:42:33+08:00"
   },
-  "SECURITY:VIX_LEVEL:VIX:2026-11-18": {
-    "market": "VIX_LEVEL",
-    "ticker": "VIX",
-    "valuation_anchor_date": "2026-11-18",
-    "trade_date": "2026-11-17",
-    "return_pct": null,
-    "status": "stale",
-    "source": "CBOE",
-    "calendar_is_open": null,
-    "error": "VIX trade_date=2026-11-17 与 valuation_anchor_date=2026-11-18 不一致",
-    "fetched_at": "2026-11-19T08:42:42+08:00",
-    "value": 25.46,
-    "display_value": "25.46",
-    "value_type": "level"
-  },
   "SECURITY:US:META:2026-11-18": {
     "market": "US",
     "ticker": "META",
@@ -214532,18 +214295,6 @@
     "error": "",
     "fetched_at": "2026-11-19T08:43:52+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-11-18": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-11-18",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-19T08:43:53+08:00"
-  },
   "SECURITY:HK:02476:2026-11-18": {
     "market": "HK",
     "ticker": "02476",
@@ -214639,18 +214390,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-19T08:44:06+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-11-18": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-11-18",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-19T08:44:07+08:00"
   },
   "SECURITY:US:NVMI:2026-11-18": {
     "market": "US",
@@ -215287,18 +215026,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-11-19T08:45:28+08:00"
-  },
-  "SECURITY:UNKNOWN:BRK_B:2026-11-18": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-11-18",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-11-19T08:45:29+08:00"
   },
   "SECURITY:US:CAT:2026-11-18": {
     "market": "US",
@@ -222343,5 +222070,269 @@
     "calendar_is_open": false,
     "error": "",
     "fetched_at": "2026-11-26T21:16:02+08:00"
+  },
+  "SECURITY:CN:300308:2026-12-04": {
+    "market": "CN",
+    "ticker": "300308",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -9.115320265218019,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:31+08:00"
+  },
+  "SECURITY:CN:300502:2026-12-04": {
+    "market": "CN",
+    "ticker": "300502",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -8.237601569066955,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:33+08:00"
+  },
+  "SECURITY:CN:002463:2026-12-04": {
+    "market": "CN",
+    "ticker": "002463",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -6.867891513560808,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:34+08:00"
+  },
+  "SECURITY:HK:00522:2026-12-04": {
+    "market": "HK",
+    "ticker": "00522",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -9.024896265560168,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:36+08:00"
+  },
+  "SECURITY:KR:005930:2026-12-04": {
+    "market": "KR",
+    "ticker": "005930",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -4.55,
+    "status": "traded",
+    "source": "pykrx_ohlcv_pct",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:40+08:00"
+  },
+  "SECURITY:KR:000660:2026-12-04": {
+    "market": "KR",
+    "ticker": "000660",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -4.804804804804805,
+    "status": "traded",
+    "source": "pykrx_ohlcv_pct",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:41+08:00"
+  },
+  "SECURITY:CN:688825:2026-12-04": {
+    "market": "CN",
+    "ticker": "688825",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": 0.5115089514066362,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:42+08:00"
+  },
+  "SECURITY:HK:02476:2026-12-04": {
+    "market": "HK",
+    "ticker": "02476",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -8.926961226330032,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:43+08:00"
+  },
+  "SECURITY:CN:002384:2026-12-04": {
+    "market": "CN",
+    "ticker": "002384",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -9.55213828712539,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:44+08:00"
+  },
+  "SECURITY:CN:688498:2026-12-04": {
+    "market": "CN",
+    "ticker": "688498",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -3.535802589430348,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:45+08:00"
+  },
+  "SECURITY:CN:600941:2026-12-04": {
+    "market": "CN",
+    "ticker": "600941",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": 0.17419916771508337,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:46+08:00"
+  },
+  "SECURITY:CN:601088:2026-12-04": {
+    "market": "CN",
+    "ticker": "601088",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": 0.2624671916010346,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:47+08:00"
+  },
+  "SECURITY:CN:300750:2026-12-04": {
+    "market": "CN",
+    "ticker": "300750",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -3.1325301204819245,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:49+08:00"
+  },
+  "SECURITY:HK:00883:2026-12-04": {
+    "market": "HK",
+    "ticker": "00883",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -1.0299625468164764,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:55+08:00"
+  },
+  "SECURITY:HK:01179:2026-12-04": {
+    "market": "HK",
+    "ticker": "01179",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -0.43478260869564966,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:56+08:00"
+  },
+  "SECURITY:HK:00700:2026-12-04": {
+    "market": "HK",
+    "ticker": "00700",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -2.165008777062616,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:57+08:00"
+  },
+  "SECURITY:CN:688519:2026-12-04": {
+    "market": "CN",
+    "ticker": "688519",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -7.613421550094513,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:51:58+08:00"
+  },
+  "SECURITY:HK:02249:2026-12-04": {
+    "market": "HK",
+    "ticker": "02249",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -2.788844621513953,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:52:01+08:00"
+  },
+  "SECURITY:HK:09630:2026-12-04": {
+    "market": "HK",
+    "ticker": "09630",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -6.976744186046513,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:52:02+08:00"
+  },
+  "SECURITY:HK:02259:2026-12-04": {
+    "market": "HK",
+    "ticker": "02259",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -4.051724137931034,
+    "status": "traded",
+    "source": "ak_stock_hk_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:52:03+08:00"
+  },
+  "SECURITY:CN:601985:2026-12-04": {
+    "market": "CN",
+    "ticker": "601985",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": 0.10214504596528506,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:52:04+08:00"
+  },
+  "SECURITY:CN:603067:2026-12-04": {
+    "market": "CN",
+    "ticker": "603067",
+    "valuation_anchor_date": "2026-12-04",
+    "trade_date": "2026-12-04",
+    "return_pct": -9.982713915298191,
+    "status": "traded",
+    "source": "ak_stock_zh_a_daily_sina_qfq_close_calc",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-04T22:52:05+08:00"
   }
 }

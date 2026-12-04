@@ -3,8 +3,8 @@
   "funds": {
     "021000": {
       "baseline": {
-        "value": "暂停申购",
-        "observed_at": "2026-11-26T21:13:57+08:00"
+        "value": "暂不销售",
+        "observed_at": "2026-12-04T22:51:04+08:00"
       },
       "events": {
         "cd7e4c265df13eae62e8f3a8d2697aa1b42d4ccff85ee12ec2da623984d8e35a": {
@@ -15,13 +15,22 @@
           "detected_at": "2026-11-26T21:13:57+08:00",
           "last_attempt_at": "2026-11-26T21:13:53+08:00",
           "generated_at": "2026-11-26T21:13:57+08:00"
+        },
+        "a17a165b9d10873e2f35244dc100e66eac9426f59b8ba3bfeae21805f9a220a2": {
+          "id": "a17a165b9d10873e2f35244dc100e66eac9426f59b8ba3bfeae21805f9a220a2",
+          "old_value": "暂停申购",
+          "new_value": "暂不销售",
+          "observed_at": "2026-12-04T22:51:04+08:00",
+          "detected_at": "2026-12-04T22:51:04+08:00",
+          "last_attempt_at": "2026-12-04T22:51:00+08:00",
+          "generated_at": "2026-12-04T22:51:04+08:00"
         }
       }
     },
     "019441": {
       "baseline": {
         "value": "5元",
-        "observed_at": "2026-11-26T21:13:58+08:00"
+        "observed_at": "2026-12-04T22:51:05+08:00"
       },
       "events": {
         "62d0902191959c950ca2ed2ba62f67f006a360521dee08de6ec62ab9ed824934": {
@@ -37,50 +46,60 @@
     },
     "000834": {
       "baseline": {
-        "value": "10元",
-        "observed_at": "2026-11-26T21:13:59+08:00"
+        "value": "5元",
+        "observed_at": "2026-12-04T22:51:05+08:00"
       },
-      "events": {}
+      "events": {
+        "9adde7fa6732d5f034463cfc40aebe38dd1b2828e7c7f7fcf76e4493eb533a36": {
+          "id": "9adde7fa6732d5f034463cfc40aebe38dd1b2828e7c7f7fcf76e4493eb533a36",
+          "old_value": "10元",
+          "new_value": "5元",
+          "observed_at": "2026-12-04T22:51:05+08:00",
+          "detected_at": "2026-12-04T22:51:05+08:00",
+          "last_attempt_at": "2026-12-04T22:51:00+08:00",
+          "generated_at": "2026-12-04T22:51:06+08:00"
+        }
+      }
     },
     "539001": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-26T21:14:00+08:00"
+        "observed_at": "2026-12-04T22:51:07+08:00"
       },
       "events": {}
     },
     "016452": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-26T21:14:00+08:00"
+        "observed_at": "2026-12-04T22:51:07+08:00"
       },
       "events": {}
     },
     "019736": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-26T21:14:01+08:00"
+        "observed_at": "2026-12-04T22:51:08+08:00"
       },
       "events": {}
     },
     "019547": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:02+08:00"
+        "observed_at": "2026-12-04T22:51:09+08:00"
       },
       "events": {}
     },
     "019172": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-26T21:14:03+08:00"
+        "observed_at": "2026-12-04T22:51:10+08:00"
       },
       "events": {}
     },
     "040046": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:04+08:00"
+        "observed_at": "2026-12-04T22:51:11+08:00"
       },
       "events": {
         "6df45a23781525f77915a28b62b48a177c02fa147ba7427d4e16de78ecebcc94": {
@@ -97,14 +116,14 @@
     "019524": {
       "baseline": {
         "value": "5元",
-        "observed_at": "2026-11-26T21:14:05+08:00"
+        "observed_at": "2026-12-04T22:51:12+08:00"
       },
       "events": {}
     },
     "022525": {
       "baseline": {
-        "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:06+08:00"
+        "value": "暂不销售",
+        "observed_at": "2026-12-04T22:51:13+08:00"
       },
       "events": {
         "3653dcd6e725e7d06d0f20c3efcf46f4cbb66840af5530f10137709f16260001": {
@@ -115,48 +134,57 @@
           "detected_at": "2026-11-26T21:14:06+08:00",
           "last_attempt_at": "2026-11-26T21:13:53+08:00",
           "generated_at": "2026-11-26T21:14:06+08:00"
+        },
+        "977ccfa84395243b76d72d1b6b5c530c68be83f4fa8646a1ec5806c463692f99": {
+          "id": "977ccfa84395243b76d72d1b6b5c530c68be83f4fa8646a1ec5806c463692f99",
+          "old_value": "暂停申购",
+          "new_value": "暂不销售",
+          "observed_at": "2026-12-04T22:51:13+08:00",
+          "detected_at": "2026-12-04T22:51:13+08:00",
+          "last_attempt_at": "2026-12-04T22:51:00+08:00",
+          "generated_at": "2026-12-04T22:51:13+08:00"
         }
       }
     },
     "015299": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:07+08:00"
+        "observed_at": "2026-12-04T22:51:14+08:00"
       },
       "events": {}
     },
     "016055": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:08+08:00"
+        "observed_at": "2026-12-04T22:51:15+08:00"
       },
       "events": {}
     },
     "016532": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:09+08:00"
+        "observed_at": "2026-12-04T22:51:16+08:00"
       },
       "events": {}
     },
     "160213": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:11+08:00"
+        "observed_at": "2026-12-04T22:51:17+08:00"
       },
       "events": {}
     },
     "018043": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:12+08:00"
+        "observed_at": "2026-12-04T22:51:18+08:00"
       },
       "events": {}
     },
     "270042": {
       "baseline": {
-        "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:12+08:00"
+        "value": "5元",
+        "observed_at": "2026-12-04T22:51:19+08:00"
       },
       "events": {
         "d9b215a8b6f082ded1aaeb49bafc240a041d12ca402c3c987b77b793d375c989": {
@@ -167,62 +195,71 @@
           "detected_at": "2026-10-19T14:30:44+08:00",
           "last_attempt_at": "2026-10-19T14:30:25+08:00",
           "generated_at": "2026-10-19T14:30:45+08:00"
+        },
+        "64e11d8743744aafef55aa612c9432a1577f6130ce14c205c0d698af105b37e1": {
+          "id": "64e11d8743744aafef55aa612c9432a1577f6130ce14c205c0d698af105b37e1",
+          "old_value": "暂停申购",
+          "new_value": "5元",
+          "observed_at": "2026-12-04T22:51:19+08:00",
+          "detected_at": "2026-12-04T22:51:19+08:00",
+          "last_attempt_at": "2026-12-04T22:51:00+08:00",
+          "generated_at": "2026-12-04T22:51:19+08:00"
         }
       }
     },
     "161130": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:13+08:00"
+        "observed_at": "2026-12-04T22:51:20+08:00"
       },
       "events": {}
     },
     "018966": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:14+08:00"
+        "observed_at": "2026-12-04T22:51:21+08:00"
       },
       "events": {}
     },
     "017641": {
       "baseline": {
         "value": "10元",
-        "observed_at": "2026-11-26T21:14:15+08:00"
+        "observed_at": "2026-12-04T22:51:22+08:00"
       },
       "events": {}
     },
     "018064": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:16+08:00"
+        "observed_at": "2026-12-04T22:51:23+08:00"
       },
       "events": {}
     },
     "050025": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:17+08:00"
+        "observed_at": "2026-12-04T22:51:24+08:00"
       },
       "events": {}
     },
     "017028": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:18+08:00"
+        "observed_at": "2026-12-04T22:51:25+08:00"
       },
       "events": {}
     },
     "007721": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:18+08:00"
+        "observed_at": "2026-12-04T22:51:26+08:00"
       },
       "events": {}
     },
     "161125": {
       "baseline": {
         "value": "暂停申购",
-        "observed_at": "2026-11-26T21:14:20+08:00"
+        "observed_at": "2026-12-04T22:51:27+08:00"
       },
       "events": {}
     }
