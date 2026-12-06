@@ -222,26 +222,31 @@ def check_once(
     branch: str,
     remotes: list[str],
     python_exe: str,
-) -> int:
-    active_remote = pull_latest(branch, remotes)
-    try:
-        command = load_command(command_file)
-    except CommandWatcherError as exc:
-        log(f"[ERROR] {exc}")
-        return 1
+) -> int | None:
+    # 同时保护轮询拉取和执行后的状态提交。占用时不读取或重置待执行指令。
+    with service_runner.service_workspace_lock() as acquired:
+        if not acquired:
+            log("其他 AHNS 任务正在运行，留待下次轮询。")
+            return None
+        active_remote = pull_latest(branch, remotes)
+        try:
+            command = load_command(command_file)
+        except CommandWatcherError as exc:
+            log(f"[ERROR] {exc}")
+            return 1
 
-    if not command_requests_run(command):
-        status = str(command.get("status") or "idle").strip() or "idle"
-        log(f"No run command. status={status}, run_flag={command.get('run_flag', 0)}")
-        return 0
+        if not command_requests_run(command):
+            status = str(command.get("status") or "idle").strip() or "idle"
+            log(f"No run command. status={status}, run_flag={command.get('run_flag', 0)}")
+            return 0
 
-    return run_requested_command(
-        command,
-        command_file=command_file,
-        branch=branch,
-        remote=active_remote,
-        python_exe=python_exe,
-    )
+        return run_requested_command(
+            command,
+            command_file=command_file,
+            branch=branch,
+            remote=active_remote,
+            python_exe=python_exe,
+        )
 
 
 def is_likely_network_or_git_sync_error(exc: Exception) -> bool:
@@ -361,16 +366,19 @@ def main(argv: list[str] | None = None) -> int:
                 remotes=remotes,
                 python_exe=str(args.python_exe),
             )
-            record_success(state, base_interval_seconds=interval_seconds)
+            if exit_code is not None:
+                record_success(state, base_interval_seconds=interval_seconds)
         except Exception as exc:
             record_failure(state, exc, base_interval_seconds=interval_seconds)
             exit_code = 1
 
         if args.once:
-            return int(exit_code)
+            return 0 if exit_code is None else int(exit_code)
 
         time.sleep(state.current_sleep_seconds)
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(sys.argv[1:]))
+    from tools.windows_service_job import service_entrypoint
+
+    raise SystemExit(service_entrypoint(main, sys.argv[1:]))

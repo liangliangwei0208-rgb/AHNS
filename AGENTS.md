@@ -40,6 +40,9 @@
 - 手机端触发小电脑运行优先用 GitHub Actions workflow `Trigger Service Command`。它只把 Gitee `service_command.json` 写成 `run_flag=1` 并推回 Gitee；小电脑仍只监听 `gitee/main`，下一轮轮询后运行服务流程。该 workflow 会打印触发摘要、Gitee fetch、指令提交和每次送达尝试，并按多种 Git/HTTP 参数重试 Gitee 推送；Git push 全部失败时，会用 Gitee API 兜底更新指令文件。`holding_fund_code` 留空表示按基金库自动检测持仓变化，填写 6 位基金代码会让小电脑本轮强制生成该基金持仓变化图。
 - 坐在小电脑服务器前需要手动运行时，可打开 `service_gui.py` 或双击 `start_service_gui.ps1`。GUI 的“立即运行 service_main”按当前时间窗口运行服务流程；“强制刷新限购+持仓缓存”刷新全基金池限购状态和前十大持仓，并提交推送到 Gitee，不生成图片、不发邮件。两项按钮都会直接调用 `service_runner.py`，不修改 `service_command.json`，不需要 `run_flag=1`。
 - `AHNS Service GUI` 计划任务会在 `Administrator` 登录桌面后自动打开 GUI；GUI 依赖交互桌面，不能在无人登录前显示窗口。
+- `AHNS Service Daily Run` 每天北京时间 08:15（盘后窗口）和 12:25（富途夜盘窗口）各触发一次，含周末。通过 `start_service_scheduled.py` 后台调用 `service_runner.py --scheduled`，只同步 `gitee/main` 和该轮运行缓存，不写入或消费 Gitee 指令。要求 `Administrator` 已登录，锁屏可运行，不唤醒、不补跑，不改变休市逻辑。
+- 定时任务、GUI 和 Gitee 监听按同一检出共用 `logs/service_workspace.lock`。定时任务最多等 15 分钟（超时退出码 `75`），GUI 遇忙可稍后重试；监听器遇忙不拉取或改写指令，留待下次轮询。部署涉及锁的更新时，等业务空闲后重启监听器再启用定时任务。
+- 定时运行要求 `main` 工作区干净，且与 Gitee 相比没有尚未同步的非缓存提交。若上轮推送失败，下一轮可以继续推送仅含运行缓存的提交；不要通过放宽检查让定时任务代推源码或指令。
 - `Trigger Service Command` 需要 GitHub Actions Secret `GITEE_PRIVATE_CODE`。该值必须放在 Secrets，不要放普通 Variables，不要写入 README、AGENTS、workflow 明文或本地 Git config。
 - 小电脑监听运行时间是北京时间 06:00-24:00。`AHNS Command Watcher` 每日 06:00 和登录后启动；`start_ahns_command_watcher.ps1` 在 06:00 前直接退出；`AHNS Command Watcher Stop` 每日 00:00 停止监听。
 - `AHNS Health Monitor` 在 06:00-24:00 每 5 分钟检查监听器、Futu、ToDesk 和 GUI。业务失败不重启 Windows；只有监听器 15 分钟内连续 3 次无法存活时才限频重启整机，6 小时内最多一次。
@@ -55,6 +58,7 @@
 ```powershell
 schtasks /Query /TN "Futu OpenD Autostart"
 schtasks /Query /TN "AHNS Service GUI" /V /FO LIST
+Get-ScheduledTaskInfo -TaskName 'AHNS Service Daily Run' | Select-Object NextRunTime, LastRunTime, LastTaskResult
 schtasks /Query /TN "AHNS Command Watcher"
 schtasks /Query /TN "AHNS Command Watcher Stop"
 schtasks /Query /TN "AHNS Health Monitor" /V /FO LIST
@@ -71,6 +75,7 @@ Get-CimInstance Win32_Process |
 
 & "C:\Users\Administrator\Desktop\AHNS\tail_ahns_log.ps1"
 Get-Content "C:\Users\Administrator\Desktop\AHNS\logs\service_gui.log" -Tail 80
+Get-Content "C:\Users\Administrator\Desktop\AHNS\logs\service_scheduled.log" -Encoding UTF8 -Tail 80
 Get-Content "C:\Users\Administrator\Desktop\AHNS\logs\health_monitor.log" -Tail 80
 Get-Content "C:\Users\Administrator\Desktop\AHNS\logs\server_power.log" -Tail 80
 Get-ChildItem "C:\Users\Administrator\Desktop\AHNS\logs\diagnostics" -File
@@ -158,6 +163,7 @@ Service另含 `strategy/gdp.py --no-show`，同一11:30–23:50窗口内每天�
 - `check_project.py`：运行前自检入口，只检查不修改，用于确认环境、缓存容量与保留策略、依赖、邮箱配置和流程配置是否基本正常。
 - `service_command_watcher.py`：小电脑服务器长期监听入口，默认监听 `gitee/main` 的 `service_command.json`，根据 `run_flag` 触发服务流程。
 - `service_runner.py`：小电脑服务器单次运行流程，负责 pull、运行 `service_main.py` 或限购/持仓缓存强刷脚本、提交允许范围内的变化、push；使用 `--refresh-fund-limit-cache` 时不运行 Service 流程、不生成图片、不发邮件。
+- `start_service_scheduled.py`：小电脑定时任务的后台入口，UTF-8 记录启动、跳过原因和退出码；定时日志达到 20 MB 时于下次启动轮换一份备份。
 - `service_gui.py`：小电脑服务器一键运行图形界面，提供 Service 流程与“强制刷新限购+持仓缓存”两个按钮，均通过 `service_runner.py` 同步运行结果。
 - `service_main.py`：小电脑服务触发后的业务入口，复用 `git_main.py` 总控逻辑，但使用包含富途夜盘窗口的 Service 流程。
 - `.github/workflows/trigger-service-command.yml`：GitHub App 手动触发小电脑运行的入口，只编译并调用 `tools/trigger_service_command.py`，不直接内嵌复杂业务逻辑，不运行主业务流程。

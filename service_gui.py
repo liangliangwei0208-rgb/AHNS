@@ -287,6 +287,9 @@ class ServiceGuiApp:
             if exit_code == 0:
                 self.status_var.set("成功")
                 self._append_log(f"\n========== {task_name} 成功 ==========\n")
+            elif exit_code == service_runner.SERVICE_BUSY_EXIT_CODE:
+                self.status_var.set("已有任务在运行，本次跳过")
+                self._append_log(f"\n========== {task_name} 跳过，请稍后重试 ==========\n")
             else:
                 self.status_var.set(f"失败，退出码 {exit_code}")
                 self._append_log(f"\n========== {task_name} 失败，退出码 {exit_code} ==========\n")

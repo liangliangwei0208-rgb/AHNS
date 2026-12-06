@@ -247,6 +247,7 @@ Set-Location "C:\Users\Administrator\Desktop\AHNS"
 
 - `Futu OpenD Autostart`：登录 `Administrator` 后启动 `C:\Users\Administrator\AppData\Roaming\Futu_OpenD\Futu_OpenD.exe`。
 - `AHNS Service GUI`：登录 `Administrator` 后打开 `service_gui.py` 图形界面；GUI 必须依附桌面会话，所以不是无人登录前后台启动。
+- `AHNS Service Daily Run`：每天北京时间 **08:15 和 12:25**（含周末）各触发一次。`start_service_scheduled.py` 在 `Administrator` 已登录时后台运行，锁屏不影响；关机、睡眠或未登录错过的时点不补跑，也不唤醒电脑。
 - `AHNS Command Watcher`：每日 06:00 启动，登录后也会启动；实际执行 `start_ahns_command_watcher.ps1`，脚本在 06:00 前会直接退出。
 - `AHNS Command Watcher Stop`：每日 00:00 停止监听任务，并结束仍在运行的 `service_command_watcher.py`。
 - `AHNS Health Monitor`：06:00-24:00 每 5 分钟检查监听器、Futu OpenD、ToDesk 和 GUI；缺失时优先重启对应进程。监听器 15 分钟内连续 3 次无法存活时才请求重启 Windows，并限制 6 小时内最多重启一次。
@@ -254,6 +255,18 @@ Set-Location "C:\Users\Administrator\Desktop\AHNS"
 - `AHNS Server Wake And Start`：当前随睡眠策略一并停用；系统交流/直流自动睡眠均设为“从不”。脚本和任务仍保留，后续需要时可以重新启用。
 
 系统蓝屏保持内核转储，并在转储完成后自动重启。普通业务脚本返回非 0 只记录失败，不会重启整台电脑；监听器进程异常退出由计划任务和健康监控负责恢复。
+
+定时任务走 `service_runner.py --scheduled`：只同步 `gitee/main`，按现有窗口运行 `service_main.py`，照常出图、发邮件并推送运行缓存，不主动写入或消费 `service_command.json`。08:15 对应盘后窗口，12:25 对应富途夜盘窗口，休市和富途登录检查保持现状。定时任务、GUI 和 Gitee 监听共享同一把本机锁。定时任务遇忙最多等 15 分钟，超时跳过（退出码 `75`）；监听器遇忙留待下一轮轮询，不清除待跑指令。
+
+查看下次定时运行和最近的任务结果：
+
+```powershell
+Get-ScheduledTaskInfo -TaskName 'AHNS Service Daily Run' |
+  Select-Object NextRunTime, LastRunTime, LastTaskResult
+Get-Content 'C:\Users\Administrator\Desktop\AHNS\logs\service_scheduled.log' -Encoding UTF8 -Tail 80
+```
+
+定时日志在首次触发时创建。每次启动检查大小，达到 20 MB 时轮换为 `service_scheduled.previous.log`，只保留一份旧日志；如果日志正在查看而无法改名，本轮继续追加。定时任务不会替你提交已有改动，也不会推送尚未同步的源码或指令提交；遇到这类提示时先检查 `git status` 和本地提交。
 
 监听日志：
 
