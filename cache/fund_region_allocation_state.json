@@ -279,7 +279,7 @@
       "last_generated_at": "2026-09-28T21:43:28+08:00"
     },
     "4": {
-      "signature": "5da6bc59e8eecb6f54948a2c94789181746a0d2eb7982f49c7d4c1b820deccdb",
+      "signature": "56cb142980a0be5303c6c7db35699956babeae176c82e2169ee07c74bdf32c85",
       "fund_codes": [
         "519981",
         "486002",
@@ -290,7 +290,7 @@
         "118001"
       ],
       "output_file": "output/fund_region_allocation/latest/4_海外基金地区分布.png",
-      "last_generated_at": "2026-10-09T13:30:39+08:00"
+      "last_generated_at": "2026-12-06T09:30:13+08:00"
     },
     "5": {
       "signature": "8df20c72bfcceaa7dc17314aee65c04038b031421891cf9c814913a910af229e",
@@ -317,5 +317,5 @@
       "last_generated_at": "2026-10-21T08:21:50+08:00"
     }
   },
-  "updated_at": "2026-10-21T08:21:50+08:00"
+  "updated_at": "2026-12-06T09:30:13+08:00"
 }
