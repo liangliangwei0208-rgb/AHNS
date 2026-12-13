@@ -230151,7 +230151,7 @@
     "source": "CBOE",
     "calendar_is_open": null,
     "error": "",
-    "fetched_at": "2026-12-13T08:19:22+08:00",
+    "fetched_at": "2026-12-13T12:28:32+08:00",
     "value": 23.25,
     "display_value": "23.25",
     "value_type": "level"
@@ -230562,7 +230562,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-13T08:19:49+08:00"
+    "fetched_at": "2026-12-13T12:28:58+08:00"
   },
   "SECURITY:HK:02476:2026-12-11": {
     "market": "HK",
@@ -230670,7 +230670,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-13T08:19:52+08:00"
+    "fetched_at": "2026-12-13T12:29:01+08:00"
   },
   "SECURITY:US:NVMI:2026-12-11": {
     "market": "US",
@@ -231318,7 +231318,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-13T08:20:03+08:00"
+    "fetched_at": "2026-12-13T12:29:13+08:00"
   },
   "SECURITY:US:CAT:2026-12-11": {
     "market": "US",
