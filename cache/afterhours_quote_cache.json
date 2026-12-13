@@ -1222,13 +1222,13 @@
   },
   "VIX_LEVEL:VIX": {
     "return_pct": null,
-    "value": 26.23,
+    "value": 23.25,
     "value_type": "level",
     "status": "traded",
     "source": "CBOE",
-    "trade_date": "2026-12-10",
+    "trade_date": "2026-12-11",
     "quote_time_bj": "",
-    "fetched_at_bj": "2026-12-12T08:31:12+08:00",
-    "error": "fred: source timeout: worker terminated"
+    "fetched_at_bj": "2026-12-13T08:20:47+08:00",
+    "error": ""
   }
 }
