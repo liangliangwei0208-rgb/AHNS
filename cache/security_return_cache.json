@@ -233451,15 +233451,15 @@
     "market": "VIX_LEVEL",
     "ticker": "VIX",
     "valuation_anchor_date": "2026-12-15",
-    "trade_date": "2026-12-14",
+    "trade_date": "2026-12-15",
     "return_pct": null,
-    "status": "stale",
+    "status": "traded",
     "source": "CBOE",
     "calendar_is_open": null,
-    "error": "VIX trade_date=2026-12-14 与 valuation_anchor_date=2026-12-15 不一致",
-    "fetched_at": "2026-12-16T08:21:43+08:00",
-    "value": 24.61,
-    "display_value": "24.61",
+    "error": "",
+    "fetched_at": "2026-12-16T12:29:38+08:00",
+    "value": 25.4,
+    "display_value": "25.40",
     "value_type": "level"
   },
   "SECURITY:US:META:2026-12-15": {
@@ -233880,7 +233880,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-16T08:24:22+08:00"
+    "fetched_at": "2026-12-16T12:30:04+08:00"
   },
   "SECURITY:HK:02476:2026-12-15": {
     "market": "HK",
@@ -233988,7 +233988,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-16T08:24:59+08:00"
+    "fetched_at": "2026-12-16T12:30:07+08:00"
   },
   "SECURITY:US:NVMI:2026-12-15": {
     "market": "US",
@@ -234636,7 +234636,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-16T08:28:46+08:00"
+    "fetched_at": "2026-12-16T12:30:19+08:00"
   },
   "SECURITY:US:CAT:2026-12-15": {
     "market": "US",
@@ -235045,5 +235045,29 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-12-16T08:31:17+08:00"
+  },
+  "SECURITY:KR:005930:2026-12-16": {
+    "market": "KR",
+    "ticker": "005930",
+    "valuation_anchor_date": "2026-12-16",
+    "trade_date": "",
+    "return_pct": 0.0,
+    "status": "pending",
+    "source": "market_close_not_confirmed",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-16T12:33:12+08:00"
+  },
+  "SECURITY:KR:000660:2026-12-16": {
+    "market": "KR",
+    "ticker": "000660",
+    "valuation_anchor_date": "2026-12-16",
+    "trade_date": "",
+    "return_pct": 0.0,
+    "status": "pending",
+    "source": "market_close_not_confirmed",
+    "calendar_is_open": true,
+    "error": "",
+    "fetched_at": "2026-12-16T12:33:21+08:00"
   }
 }
