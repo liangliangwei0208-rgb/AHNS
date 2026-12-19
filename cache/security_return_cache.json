@@ -238428,15 +238428,15 @@
     "market": "VIX_LEVEL",
     "ticker": "VIX",
     "valuation_anchor_date": "2026-12-18",
-    "trade_date": "2026-12-17",
+    "trade_date": "2026-12-18",
     "return_pct": null,
-    "status": "stale",
+    "status": "traded",
     "source": "CBOE",
     "calendar_is_open": null,
-    "error": "VIX trade_date=2026-12-17 与 valuation_anchor_date=2026-12-18 不一致",
-    "fetched_at": "2026-12-19T08:21:43+08:00",
-    "value": 20.38,
-    "display_value": "20.38",
+    "error": "",
+    "fetched_at": "2026-12-19T12:29:51+08:00",
+    "value": 17.39,
+    "display_value": "17.39",
     "value_type": "level"
   },
   "SECURITY:US:META:2026-12-18": {
@@ -238857,7 +238857,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-19T08:24:26+08:00"
+    "fetched_at": "2026-12-19T12:30:17+08:00"
   },
   "SECURITY:HK:02476:2026-12-18": {
     "market": "HK",
@@ -238965,7 +238965,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-19T08:25:03+08:00"
+    "fetched_at": "2026-12-19T12:30:20+08:00"
   },
   "SECURITY:US:NVMI:2026-12-18": {
     "market": "US",
@@ -239613,7 +239613,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-19T08:28:51+08:00"
+    "fetched_at": "2026-12-19T12:30:32+08:00"
   },
   "SECURITY:US:CAT:2026-12-18": {
     "market": "US",
