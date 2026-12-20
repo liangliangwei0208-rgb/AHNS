@@ -8,12 +8,9 @@
     "raw_daily_limit_amount": "10.0"
   },
   "001092": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:31+08:00",
     "value": "10元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "10.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/001092.html"
   },
   "002891": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -32,20 +29,14 @@
     "raw_daily_limit_amount": "5000.0"
   },
   "006679": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
-    "value": "暂停申购",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "暂停申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "0"
+    "fetched_at": "2026-12-20T12:29:41+08:00",
+    "value": "暂不销售",
+    "source": "eastmoney_html:https://fund.eastmoney.com/006679.html"
   },
   "007844": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:39+08:00",
     "value": "暂停申购",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "暂停申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "10.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/007844.html"
   },
   "008254": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -56,28 +47,19 @@
     "raw_daily_limit_amount": "2000.0"
   },
   "008401": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:36+08:00",
     "value": "50元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "50.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/008401.html"
   },
   "009975": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:51+08:00",
     "value": "1000元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "1000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/009975.html"
   },
   "012868": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:52+08:00",
     "value": "暂停申购",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "暂停申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "10.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/012868.html"
   },
   "012922": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -96,20 +78,14 @@
     "raw_daily_limit_amount": "100.0"
   },
   "015202": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:27+08:00",
     "value": "暂停申购",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "暂停申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "200.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/015202.html"
   },
   "015205": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:27+08:00",
     "value": "不限额度",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "开放申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "100000000000"
+    "source": "eastmoney_html:https://fund.eastmoney.com/015205.html"
   },
   "016665": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -128,20 +104,14 @@
     "raw_daily_limit_amount": "500.0"
   },
   "017072": {
-    "fetched_at": "2026-12-17T12:29:27+08:00",
+    "fetched_at": "2026-12-20T12:29:57+08:00",
     "value": "不限额度",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "开放申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "100000000000"
+    "source": "eastmoney_html:https://fund.eastmoney.com/017072.html"
   },
   "017145": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:49+08:00",
     "value": "1.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "10000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/017145.html"
   },
   "017437": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -152,20 +122,14 @@
     "raw_daily_limit_amount": "200.0"
   },
   "017654": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:26+08:00",
     "value": "50.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "500000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/017654.html"
   },
   "017731": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:28+08:00",
     "value": "1000元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "1000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/017731.html"
   },
   "018036": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -176,12 +140,9 @@
     "raw_daily_limit_amount": "10000.0"
   },
   "018229": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:44+08:00",
     "value": "50.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "500000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/018229.html"
   },
   "018852": {
     "fetched_at": "2026-10-09T13:19:10+08:00",
@@ -194,12 +155,9 @@
     "sale_availability_source": "eastmoney_html:https://fund.eastmoney.com/018852.html"
   },
   "019231": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:53+08:00",
     "value": "60.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "600000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/019231.html"
   },
   "021277": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -234,60 +192,39 @@
     "raw_daily_limit_amount": "5000.0"
   },
   "118001": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:43+08:00",
     "value": "500.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "5000000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/118001.html"
   },
   "160140": {
-    "fetched_at": "2026-12-17T12:29:27+08:00",
+    "fetched_at": "2026-12-20T12:30:00+08:00",
     "value": "不限额度",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "开放申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "100000000000"
+    "source": "eastmoney_html:https://fund.eastmoney.com/160140.html"
   },
   "163813": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:46+08:00",
     "value": "500.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "5000000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/163813.html"
   },
   "164212": {
-    "fetched_at": "2026-12-17T12:29:27+08:00",
+    "fetched_at": "2026-12-20T12:29:54+08:00",
     "value": "1000元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "1000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/164212.html"
   },
   "486002": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:34+08:00",
     "value": "5.00万元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "50000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/486002.html"
   },
   "519696": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:32+08:00",
     "value": "不限额度",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "开放申购",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "100000000000"
+    "source": "eastmoney_html:https://fund.eastmoney.com/519696.html"
   },
   "519981": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:33+08:00",
     "value": "500元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "500.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/519981.html"
   },
   "539002": {
     "fetched_at": "2026-12-17T12:29:26+08:00",
@@ -298,12 +235,9 @@
     "raw_daily_limit_amount": "3000.0"
   },
   "018853": {
-    "fetched_at": "2026-12-17T12:29:26+08:00",
+    "fetched_at": "2026-12-20T12:29:41+08:00",
     "value": "1000元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "1000.0"
+    "source": "eastmoney_html:https://fund.eastmoney.com/018853.html"
   },
   "019441": {
     "fetched_at": "2026-12-18T12:29:36+08:00",
@@ -506,11 +440,8 @@
     "sale_availability_source": "eastmoney_html:https://fund.eastmoney.com/021000.html"
   },
   "080006": {
-    "fetched_at": "2026-12-17T12:29:27+08:00",
-    "value": "100元",
-    "source": "eastmoney_purchase_status_bulk",
-    "raw_purchase_status": "限大额",
-    "raw_redeem_status": "开放赎回",
-    "raw_daily_limit_amount": "100.0"
+    "fetched_at": "2026-12-20T12:30:00+08:00",
+    "value": "1.00万元",
+    "source": "eastmoney_html:https://fund.eastmoney.com/080006.html"
   }
 }
