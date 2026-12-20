@@ -222437,18 +222437,6 @@
     "error": "",
     "fetched_at": "2026-12-06T09:26:22+08:00"
   },
-  "SECURITY:UNKNOWN:JP3236330001:2026-12-04": {
-    "market": "UNKNOWN",
-    "ticker": "JP3236330001",
-    "valuation_anchor_date": "2026-12-04",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-07T12:28:19+08:00"
-  },
   "SECURITY:US:LLY:2026-12-04": {
     "market": "US",
     "ticker": "LLY",
@@ -222484,18 +222472,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-12-06T09:26:29+08:00"
-  },
-  "SECURITY:UNKNOWN:285A:2026-12-04": {
-    "market": "UNKNOWN",
-    "ticker": "285A",
-    "valuation_anchor_date": "2026-12-04",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-07T12:28:22+08:00"
   },
   "SECURITY:US:NVMI:2026-12-04": {
     "market": "US",
@@ -223072,18 +223048,6 @@
     "calendar_is_open": true,
     "error": "",
     "fetched_at": "2026-12-06T09:27:57+08:00"
-  },
-  "SECURITY:UNKNOWN:BRK_B:2026-12-04": {
-    "market": "UNKNOWN",
-    "ticker": "BRK_B",
-    "valuation_anchor_date": "2026-12-04",
-    "trade_date": "",
-    "return_pct": 0.0,
-    "status": "missing",
-    "source": "calendar_failed",
-    "calendar_is_open": null,
-    "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-07T12:28:33+08:00"
   },
   "SECURITY:US:CAT:2026-12-04": {
     "market": "US",
@@ -238434,7 +238398,7 @@
     "source": "CBOE",
     "calendar_is_open": null,
     "error": "",
-    "fetched_at": "2026-12-19T12:29:51+08:00",
+    "fetched_at": "2026-12-20T08:19:20+08:00",
     "value": 17.39,
     "display_value": "17.39",
     "value_type": "level"
@@ -238857,7 +238821,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-19T12:30:17+08:00"
+    "fetched_at": "2026-12-20T08:19:47+08:00"
   },
   "SECURITY:HK:02476:2026-12-18": {
     "market": "HK",
@@ -238965,7 +238929,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-19T12:30:20+08:00"
+    "fetched_at": "2026-12-20T08:19:50+08:00"
   },
   "SECURITY:US:NVMI:2026-12-18": {
     "market": "US",
@@ -239613,7 +239577,7 @@
     "source": "calendar_failed",
     "calendar_is_open": null,
     "error": "未配置交易日历: market=UNKNOWN",
-    "fetched_at": "2026-12-19T12:30:32+08:00"
+    "fetched_at": "2026-12-20T08:20:02+08:00"
   },
   "SECURITY:US:CAT:2026-12-18": {
     "market": "US",
