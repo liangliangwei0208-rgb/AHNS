@@ -391,7 +391,7 @@
   },
   "015205": {
     "fund_code": "015205",
-    "fund_name": "银华全球新能源车量化优选股票(QDII)C",
+    "fund_name": "银华全球新能源车量化优选股票发起式(QDII)C",
     "source": "morningstar_direct",
     "source_url": "https://www.morningstar.cn/fund/015205.html",
     "report_date": "2026-06-30",
@@ -728,7 +728,7 @@
     "primary_regions": {},
     "subregions": {},
     "valid": false,
-    "last_checked_at": "2026-12-23T08:32:43+08:00",
+    "last_checked_at": "2026-12-24T08:33:25+08:00",
     "last_error": "晨星直连获取失败: RuntimeError('晨星页面未找到“股票地区分布”区块')",
     "fingerprint": ""
   },
